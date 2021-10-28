@@ -4,7 +4,7 @@ Uploading an image
 
 ## 1.1 Brief Description
 
-Every user can needs to upload an image before using our software. Therefore, this step is essential in the whole process of manipulating images with our software. The image which should be uploaded needs to be in `JPEG` or `PNG` format for the upload to work. The uploaded images aren't saved in a database or similar technologies.
+Every user needs to upload an image before using our software. Therefore, this step is essential in the whole process of manipulating images with our software. The image which should be uploaded needs to be in `JPEG` or `PNG` format for the upload to work. The uploaded images aren't saved in a database or similar technologies.
 
 # 2 Flow of Events
 
