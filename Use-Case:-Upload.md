@@ -42,9 +42,7 @@ Every user can needs to upload an image before using our software. Therefore, th
 
 # 4 Preconditions
 
-## 4.1 Login
-
-The user has to be logged in to the system.
+No preconditions must be fulfilled.
 
 # 5 Postconditions
 
