@@ -43,8 +43,7 @@ One functionality of our software is to convert images to a low polygon version 
 
 # 4 Preconditions
 
-## 4.1 Image upload
-The must upload an image to use the convert to low poly action.
+In order to use the convert to low polygon action the user must upload an image.
 
 # 5 Postconditions
 
