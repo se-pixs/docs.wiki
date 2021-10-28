@@ -111,7 +111,7 @@ The idea for this project is a result of missing tools in these fields of image 
 
 ### 2.2 Use Case Diagram
 
-![OUCD](./../ucd/ucd.drawio.svg)
+![OUCD](https://github.com/se-pixs/docs/blob/main/ucd/ucd.drawio.svg)
 
 ### 2.3 Technology Stack
 
