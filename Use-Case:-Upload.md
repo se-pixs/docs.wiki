@@ -19,14 +19,14 @@ Every user can needs to upload an image before using our software. Therefore, th
 
 ### 2.1.1 Activity Diagram
 
-![Organization Application Activity Diagram](./ucd-activity-diagram.drawio.svg)
+![Organization Application Activity Diagram](https://github.com/se-pixs/docs/blob/main/ucd/uc-upload-image/ucd-activity-diagram.drawio.svg)
 
 ### 2.1.2 Mock-up
 
-![Create Operation Form Wireframe](../wireframe/Start.png)
-![Create Operation Form Wireframe](../wireframe/Uploading.png)
-![Create Operation Form Wireframe](../wireframe/LoadingAction.png)
-![Create Operation Form Wireframe](../wireframe/Preview.png)
+![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/Start.png)
+![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/Uploading.png)
+![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/LoadingAction.png)
+![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/Preview.png)
 
 ### 2.1.3 Narrative
 
