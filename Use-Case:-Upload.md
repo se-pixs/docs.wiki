@@ -36,11 +36,11 @@ Every user needs to upload an image before using our software. Therefore, this s
 
 All alternative activity flows are aleady described above.
 **Invalid file format**
+If the user uploads an image that does not fit the `PNG` or `JPEG` format, a warning is thrown and the process of upload an image is cancelled. Now, the user can choose whether he/she/it wants to try the whole process again or not.
 
-**Invalid file format**
 # 3 Special Requirements
 
-(n/a)
+This process only needs one special requirements which is the right file format. If the image, which the user wants to upload, does not fit the `PNG` or `JPEG` format, the upload is cancelled. 
 
 # 4 Preconditions
 
@@ -52,4 +52,4 @@ No preconditions must be fulfilled.
 
 # 6 Extension Points
 
-(n/a)
+One major extension for the future might be to allow an upload of other file formats than `PNG` or `JPEG`. Although most images fit one of these formats, there are some more image formats we could add support for.
