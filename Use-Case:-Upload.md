@@ -34,8 +34,10 @@ Every user needs to upload an image before using our software. Therefore, this s
 
 ## 2.2 Alternative Flows
 
-(n/a)
+All alternative activity flows are aleady described above.
+**Invalid file format**
 
+**Invalid file format**
 # 3 Special Requirements
 
 (n/a)
