@@ -35,11 +35,11 @@ One functionality of our software is to convert images to a low polygon version 
 
 ## 2.2 Alternative Flows
 
-(n/a)
+All alternative activity flows are aleady described above. If an error occurred during the execution of the action convert image to low poly art, the action will be aborted and the error will be logged by the backend for further investgation.
 
 # 3 Special Requirements
 
-(n/a)
+This process only needs one special requirements which is an already uploaded image in either `PNG` or `JPEG` file format. Otherwise the action will not be executed.
 
 # 4 Preconditions
 
@@ -51,4 +51,4 @@ In order to use the convert to low polygon action the user must upload an image.
 
 # 6 Extension Points
 
-(n/a)
+Because the action convert to low poly art is an image editing actions itsself the only extension would be to support other file formats than `PNG` or `JPEG`.
