@@ -27,7 +27,7 @@ One functionality of our software is to convert images to a low polygon version 
 
 ![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/Preview.png)
 ![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/LoadingAction.png)
-![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/Preview.png)
+![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/LowPolyPreview.png)
 
 ### 2.1.3 Narrative
 
