@@ -31,11 +31,11 @@ One functionality of our software is to convert images to a low polygon version 
 
 ### 2.1.3 Narrative
 
-(n/a)
+[Link to `.feature` file](https://https://github.com/se-pixs/docs/blob/main/narratives/features/convert_low_poly.feature)
 
 ## 2.2 Alternative Flows
 
-All alternative activity flows are aleady described above. If an error occurred during the execution of the action convert image to low poly art, the action will be aborted and the error will be logged by the backend for further investgation.
+All alternative activity flows are already described above. If an error occurred during the execution of the action convert image to low poly art, the action will be aborted and the error will be logged by the backend for further investigation.
 
 # 3 Special Requirements
 
@@ -51,4 +51,4 @@ In order to use the convert to low polygon action the user must upload an image.
 
 # 6 Extension Points
 
-Because the action convert to low poly art is an image editing actions itsself the only extension would be to support other file formats than `PNG` or `JPEG`.
+Because the action convert to low poly art is an image editing actions itself the only extension would be to support other file formats than `PNG` or `JPEG`.
