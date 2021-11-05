@@ -30,7 +30,7 @@ Every user needs to upload an image before using our software. Therefore, this s
 
 ### 2.1.3 Narrative
 
-(n/a)
+[Link to `.feature` file](./narratives/features/upload_image.feature)
 
 ## 2.2 Alternative Flows
 
