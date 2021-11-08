@@ -31,7 +31,7 @@ One functionality of our software is to convert images to a low polygon version 
 
 ### 2.1.3 Narrative
 
-[Link to `.feature` file](https://https://github.com/se-pixs/docs/blob/main/narratives/features/convert_low_poly.feature)
+[Link to `.feature` file](https://github.com/se-pixs/docs/blob/main/narratives/features/convert_low_poly.feature)
 
 ## 2.2 Alternative Flows
 
