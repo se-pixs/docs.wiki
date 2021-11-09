@@ -23,7 +23,7 @@ Therefore, the process of downloading images has to be planned and implemented i
 
 ### 2.1.2 Mock-up
 
-![Preview and Download Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/Preview.png)
+![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/6Preview.png)
 
 ### 2.1.3 Narrative
 
