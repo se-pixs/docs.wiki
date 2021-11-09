@@ -23,10 +23,10 @@ Every user needs to upload an image before using our software. Therefore, this s
 
 ### 2.1.2 Mock-up
 
-![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/Start.png)
-![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/Uploading.png)
-![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/LoadingAction.png)
-![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/Preview.png)
+![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/1Start.png)
+![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/2Dragging-Image.png)
+![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/3Uploading.png)
+![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/4Loading-Action.png)
 
 ### 2.1.3 Narrative
 
