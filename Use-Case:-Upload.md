@@ -19,7 +19,7 @@ Every user needs to upload an image before using our software. Therefore, this s
 
 ### 2.1.1 Activity Diagram
 
-![Organization Application Activity Diagram](https://github.com/se-pixs/docs/blob/main/ucd/uc-upload-image/ucd-activity-diagram_upload.drawio.svg)
+![Organization Application Activity Diagram](https://github.com/se-pixs/docs/blob/main/ucd/diagrams/ucd-activity-diagram_upload.drawio.svg)
 
 ### 2.1.2 Mock-up
 
