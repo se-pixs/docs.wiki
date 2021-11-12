@@ -21,7 +21,7 @@ One functionality of our software is to convert images to a low polygon version 
 
 ### 2.1.1 Activity Diagram
 
-![Organization Application Activity Diagram](https://github.com/se-pixs/docs/tree/main/ucd/diagrams/ucd-activity-diagram_low_poly.drawio.svg)
+![Organization Application Activity Diagram](https://github.com/se-pixs/docs/blob/main/ucd/diagrams/ucd-activity-diagram_low_poly.drawio.svg)
 
 ### 2.1.2 Mock-up
 
