@@ -19,7 +19,7 @@ Therefore, the process of downloading images has to be planned and implemented i
 
 ### 2.1.1 Activity Diagram
 
-- TODO
+![Download Image UCD](https://raw.githubusercontent.com/se-pixs/docs/main/ucd/uc-upload-image/ucd-activity_diagram_download.drawio.svg)
 
 ### 2.1.2 Mock-up
 
@@ -27,7 +27,7 @@ Therefore, the process of downloading images has to be planned and implemented i
 
 ### 2.1.3 Narrative
 
-- TODO
+[link to .feature file](https://github.com/se-pixs/frontend/blob/dev/features/download_image.feature)
 
 ## 2.2 Alternative Flows
 
