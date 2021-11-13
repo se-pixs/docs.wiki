@@ -19,4 +19,6 @@ how the image will be cropped by positioning a frame over the original image.
 - if so, the original image will be sliced in accordance with the calculation executed by the backend into squarish smaller images
 - the backend then creates an .zip archive containing the slices
 - by clicking the download button the user is offered with the download of the .zip file
--
+
+### 2.1.1 Activity Diagram
+![Organization Application Activity Diagram](https://github.com/se-pixs/docs/blob/main/ucd/diagrams/ucd-activity_diagram_igpanosplit.drawio.svg)
