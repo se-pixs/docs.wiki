@@ -22,3 +22,8 @@ how the image will be cropped by positioning a frame over the original image.
 
 ### 2.1.1 Activity Diagram
 ![Organization Application Activity Diagram](https://github.com/se-pixs/docs/blob/main/ucd/diagrams/ucd-activity_diagram_igpanosplit.drawio.svg)
+
+### 2.1.2 Mock-up
+![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/1Start.png)
+![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/2Dragging-Image.png)
+![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/3Uploading.png)
