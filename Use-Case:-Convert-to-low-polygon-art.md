@@ -4,7 +4,7 @@ Converting an already uploaded image to low poly art
 
 ## 1.1 Brief Description
 
-One functionality of our software is to convert images to a low polygon version of itself. This not necessarily mean to decrease the resolution of an image but instead break down the image into many little triangles and recoloring them. This action needs some very time intensive calculations and therefore can take a while before finishing. The number of triangles can be adjusted by the user.
+One functionality of our software is to convert images to a low polygon version of itself. This does not necessarily mean to decrease the resolution of an image but instead break down the image into many small triangles and recoloring them. This action needs some very time intensive calculations and therefore can take a while before finishing. The number of triangles can be adjusted by the user.
 
 # 2 Flow of Events
 
