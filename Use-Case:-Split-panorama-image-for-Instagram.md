@@ -27,3 +27,4 @@ how the image will be cropped by positioning a frame over the original image.
 ![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/1Start.png)
 ![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/2Dragging-Image.png)
 ![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/3Uploading.png)
+![Create Operation Form Wireframe](https://www.figma.com/file/L5hWXkJUbAPg7RtabJphrG/webapp?node-id=67%3A2)
