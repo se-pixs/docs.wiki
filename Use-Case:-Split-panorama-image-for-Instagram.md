@@ -30,3 +30,26 @@ how the image will be cropped by positioning a frame over the original image.
 ![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/5.1Loading-Action-IG-pano-split.png)
 ![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/5Process.png)
 ![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/Preview-IG-pano-split.png)
+
+### 2.1.3 Narrative
+[Link to `.feature` file]()
+
+## 2.2 Alternative Flows
+
+All alternative activity flows are already described above. If an error occurred during the execution of the action convert image to low poly art, the action will be aborted and the error will be logged by the backend for further analysis.
+
+# 3 Special Requirements
+
+This process only needs one special requirements which is an already uploaded image in either `PNG` or `JPEG` file format. Otherwise the action will not be executed.
+
+# 4 Preconditions
+
+In order to use the convert to low polygon action the user must upload an image.
+
+# 5 Postconditions
+
+(n/a)
+
+# 6 Extension Points
+
+Because the action convert to low poly art is an image editing actions itself the only extension would be to support other file formats than `PNG` or `JPEG`.
