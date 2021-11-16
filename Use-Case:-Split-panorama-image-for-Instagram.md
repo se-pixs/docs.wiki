@@ -10,14 +10,14 @@ how the image will be cropped by positioning a frame over the original image.
 
 ## 2.1 Basic Flow
 - an image is uploaded by the user
-- the user chooses the "Ig pano split option"
+- the user chooses the "Instagram panorama split action"
 - the user positions a frame with the calculated resolution over the original image
 - the user confirms his actions by clicking a button
 - a progress bar indicates the status of the then executed processing
 - the backend will check weather the provided image is in a valid format
 - if not so, the image will be converted into a valid file format (jpeg)
 - if so, the original image will be sliced in accordance with the calculation executed by the backend into squarish smaller images
-- the backend then creates an .zip archive containing the slices
+- the backend then creates an .zip archive containing all slices
 - by clicking the download button the user is offered with the download of the .zip file
 
 ### 2.1.1 Activity Diagram
@@ -44,7 +44,7 @@ This process only needs one special requirements which is an already uploaded im
 
 # 4 Preconditions
 
-In order to use the convert to low polygon action the user must upload an image.
+In order to use the Instagram panorama split action the user must upload an image.
 
 # 5 Postconditions
 
@@ -52,4 +52,4 @@ In order to use the convert to low polygon action the user must upload an image.
 
 # 6 Extension Points
 
-Because the action convert to low poly art is an image editing actions itself the only extension would be to support other file formats than `PNG` or `JPEG`.
+Because the action Instagram panorama split is an image editing action itself, the only extension would be to support other file formats than `PNG` or `JPEG`.
