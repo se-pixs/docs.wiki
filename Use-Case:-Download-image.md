@@ -31,7 +31,7 @@ Therefore, the process of downloading images has to be planned and implemented i
 
 ## 2.2 Alternative Flows
 
-- TODO
+All alternative activity flows are aleady described above. Only when the backend loses the image to download or the client loses connection to the server the action will not be successfull.
 
 # 3 Special Requirements
 
