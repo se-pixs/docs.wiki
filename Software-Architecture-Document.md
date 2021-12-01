@@ -105,11 +105,13 @@ Although this project hasn't been deployed yet, there is a plan for deploying it
 The image depicts that we want to deploy the application in several containers. This is because of its easiness in handling each application. These containers will be publicly reachable through an Nginx endpoint. It will additionally server as reverse proxy. 
 
 ## 8. Implementation View
+n/a
+
 ### 8.1. Overview
-Text
+n/a
 
 ### 8.2. Layers
-Text
+n/a
 
 ## 9. Data View
 
