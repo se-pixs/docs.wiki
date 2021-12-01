@@ -114,6 +114,7 @@ n/a
 n/a
 
 ## 9. Data View
+As already mentioned in [3. Architectural Goals and Constraints](#3-architectural-goals-and-constraints)
 
 ## 10. Size and Performance
 n/a
