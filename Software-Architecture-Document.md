@@ -57,7 +57,7 @@ The dispatcher can be seen as the main controller in an application. It's respon
 4. **View**:
 The view is the visual part of an application - the user interface. In this project, this is done with the NextJS framework, which is based on ReactJS.
 
-![Flux architecture](https://raw.githubusercontent.com/facebook/flux/main/img/flux-diagram-white-background.png "FLUX architecture")
+![Flux architecture](https://facebook.github.io/flux/img/overview/flux-simple-f8-diagram-with-client-action-1300w.png "FLUX architecture")
 
 ## 3. Architectural Goals and Constraints
 
