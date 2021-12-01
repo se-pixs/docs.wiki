@@ -114,7 +114,7 @@ n/a
 n/a
 
 ## 9. Data View
-As already mentioned in [3. Architectural Goals and Constraints](#3-architectural-goals-and-constraints)
+As already mentioned in [3. Architectural Goals and Constraints](#3-architectural-goals-and-constraints) no data is saved permanently. The uploaded images are saved by using the filesystem of the host and are only associated with the session ID.
 
 ## 10. Size and Performance
 n/a
