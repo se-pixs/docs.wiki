@@ -38,6 +38,7 @@ This document describes the architecture of the PiXS project.
 This document contains the architectural representation, goals and constraints as well as the logical, deployment, implementation and data views.
 
 ## 2. Architectural Representation
+![Flux architecture](https://raw.githubusercontent.com/facebook/flux/main/img/flux-diagram-white-background.png "FLUX architecture")
 
 ## 3. Architectural Goals and Constraints
 
