@@ -119,3 +119,4 @@ n/a
 n/a
 
 ## 11. Quality
+Currently, no information for this section can be provided here. Information will be added soon (second semester).
