@@ -61,8 +61,11 @@ The view is the visual part of an application - the user interface. In this proj
 ## 3. Architectural Goals and Constraints
 
 ## 4. Use-Case View
+Below, you can see our UCD.
+![Use case diagram](https://raw.githubusercontent.com/se-pixs/docs/main/ucd/ucd-srs.drawio.svg)
+
 ### 4.1 Use-Case Realizations
-Text
+Every use case is specified by a corresponding FLUX action in the backend. As the communication between the frontend and backend happens via JSON, these actions are also defined in the JSON format. For further information of how each use case is defined, please refer to our [SRS](https://github.com/se-pixs/docs/wiki/Software-Requirements-Specification).
 
 ## 5. Logical View
 ### 5.1 Overview
