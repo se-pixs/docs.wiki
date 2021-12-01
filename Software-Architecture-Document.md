@@ -60,6 +60,21 @@ The view is the visual part of an application - the user interface. In this proj
 ![Flux architecture](https://facebook.github.io/flux/img/overview/flux-simple-f8-diagram-with-client-action-1300w.png "FLUX architecture")
 
 ## 3. Architectural Goals and Constraints
+Our architecture is designed to be as dynamic as possible. For that reason both the backend and frontend will be hosted seperately from each other and all possible actions will be defined in a json format.
+
+The frontend where all the interaction with the user take place, is developed with the JavaScript library NextJS and is also responsible for sending the actions selected by the user to our backend.
+
+Our backend, which handles all the actions received from the frontend (including the image up-/ or download), is realised as a RESTful web service with the python web framework django. It is also responsilble to provide the frontend with the allowed actions and the according parameters to set by the user as well as other requirements f.e. image format etc. The images are only temporarily saved and are identified 
+
+As already mentioned the allowed actions are defined in a json format which includes all relevant parameters of the action for the frontend, e.g name of the action, description, api route to call the action and the input parameters. 
+When a user accesses our index page, the frontend first request the action json from the backend and then display all received action dynamically including each input parameter than be tuned by the user (f.e. colorpicker, slider or valuefield). 
+
+This give us the ability to simply add another action by adding an action json or disable an action by removing it from the json configuration. We can also change the underlying python implementation e.g. for performance improvements of the action without changing anything in the frontend. The json configuration also helps in the backend to validate the parameters sended with the action.
+![Architecture overview](https://github.com/se-pixs/docs/blob/main/architecture/sad-basic-architecture.svg)
+
+Because no permanent Data is stored no authentification is necessary.
+
+Despite that our application is intended mainly to be accessed through our own instance, it is of course possible for everyone to set up their own instance. For that you only need to create an python virtual environment or conda environment. After that you need to install the depencies defined in the requirements.txt in the backend and migrate/start the django app. After that you need to install the frontend with all the required packages and start the NextJS app.
 
 ## 4. Use-Case View
 Below, you can see our UCD.
