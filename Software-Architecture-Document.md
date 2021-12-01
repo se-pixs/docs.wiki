@@ -98,7 +98,7 @@ This give us the ability to simply add another action by adding an action json o
 
 Because no permanent Data is stored no authentification is necessary.
 
-Despite that our application is intended mainly to be accessed through our own instance, it is of course possible for everyone to set up their own instance. For that you only need to create an python virtual environment or conda environment. After that you need to install the depencies defined in the requirements.txt in the backend and migrate/start the django app. After that you need to install the frontend with all the required packages and start the NextJS app.
+Despite that our application is intended mainly to be accessed through our own instance, it is of course possible for everyone to set up their own instance. For that you only need to create an python virtual environment or conda environment. After that you need to install the depencies defined in the requirements.txt in the backend and migrate/start the django app. After that you need to clone the frontend repo with all the required packages and start the NextJS app.
 
 ## 4. Use-Case View
 Below, you can see our UCD.
