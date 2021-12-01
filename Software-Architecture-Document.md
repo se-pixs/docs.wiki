@@ -118,7 +118,9 @@ The process starts with the user requesting data from our webapp. This initial r
 ### 5.2 Architecturally Significant Design Packages
 On this section you can find our class diagrams for the backend. For obvious reasons the complete frontend fulfills the controller tasks of the application. But the frontend also responsible for creating action requests. 
 In the backend the action collection part and the image entity represents the store part of the FLUX application. The executor class is responsible for all tasks regarding the dispatcher.
-Here you can find the class diagramms for ![backend](https://github.com/se-pixs/docs/blob/main/class-diagrams/class-diagram-Backend.drawio.svg) and ![frontend](https://github.com/se-pixs/docs/blob/main/class-diagrams/class-diagram-frontend.drawio.svg)
+Here you can find the class diagramms for the backend and frontend 
+![backend](https://github.com/se-pixs/docs/blob/main/class-diagrams/class-diagram-Backend.drawio.svg)
+![frontend](https://github.com/se-pixs/docs/blob/main/class-diagrams/class-diagram-frontend.drawio.svg)
 
 ## 6. Process View
 
