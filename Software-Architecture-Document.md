@@ -66,12 +66,12 @@ The frontend where all the interaction with the user take place, is developed wi
 
 Our backend, which handles all the actions received from the frontend (including the image up-/ or download), is realised as a RESTful web service with the python web framework django. It is also responsilble to provide the frontend with the allowed actions and the according parameters to set by the user as well as other requirements f.e. image format etc. The images are only temporarily saved and are identified 
 
+![Architecture overview](https://github.com/se-pixs/docs/blob/main/architecture/sad-basic-architecture.svg)
+
 As already mentioned the allowed actions are defined in a json format which includes all relevant parameters of the action for the frontend, e.g name of the action, description, api route to call the action and the input parameters. 
 When a user accesses our index page, the frontend first request the action json from the backend and then display all received action dynamically including each input parameter than be tuned by the user (f.e. colorpicker, slider or valuefield). 
 
 This give us the ability to simply add another action by adding an action json or disable an action by removing it from the json configuration. We can also change the underlying python implementation e.g. for performance improvements of the action without changing anything in the frontend. The json configuration also helps in the backend to validate the parameters sended with the action.
-
-![Architecture overview](https://github.com/se-pixs/docs/blob/main/architecture/sad-basic-architecture.svg)
 
 Because no permanent Data is stored no authentification is necessary.
 
