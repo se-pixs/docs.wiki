@@ -2,7 +2,6 @@
 
 ## Table of contents
 
-- [PiXS - Software Requirements Specification](#pixs---software-requirements-specification)
 - Introduction
   - Purpose
   - Scope
