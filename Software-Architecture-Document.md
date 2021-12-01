@@ -32,8 +32,10 @@ This document describes the architecture of the PiXS project.
 | [UC download image](https://github.com/se-pixs/docs/wiki/Use-Case:-Download-image) | 01.12.2021 | PiXS |
 | [UC split landscape photo](https://github.com/se-pixs/docs/wiki/Use-Case:-Split-panorama-image-for-Instagram) | 01.12.2021 | PiXS |
 | [UC upload image](https://github.com/se-pixs/docs/wiki/Use-Case:-Upload-image) | 01.12.2021 | PiXS |
+| [FLUX](https://github.com/facebook/flux) | 01.12.2021 | PiXS |
 
 ### 1.5 Overview
+This document contains the architectural representation, goals and constraints as well as the logical, deployment, implementation and data views.
 
 ## 2. Architectural Representation
 
