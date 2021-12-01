@@ -21,7 +21,7 @@ This document describes the architecture of the PiXS project.
 | tbd         | to be determined                                |
 | UCD         | Use Case Diagram                                |
 | webapp      | Web Application                                 |
-| SPA         | Single page application                                 |
+| SPA         | Single page application                         |
 
 
 ### 1.4 References
@@ -37,6 +37,7 @@ This document describes the architecture of the PiXS project.
 | [FLUX](https://github.com/facebook/flux) | 01.12.2021 | PiXS |
 | [NextJS](https://nextjs.org/) | 01.12.2021 | Vercel |
 | [React](https://reactjs.org/) | 01.12.2021 | Facebook |
+| [Django](https://www.djangoproject.com/) | 01.12.2021 | Django Software Foundation |
 
 ### 1.5 Overview
 This document contains the architectural representation, goals and constraints as well as the logical, deployment, implementation and data views.
