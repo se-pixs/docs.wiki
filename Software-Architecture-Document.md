@@ -70,7 +70,10 @@ Every use case is specified by a corresponding FLUX action in the backend. As th
 
 ## 5. Logical View
 ### 5.1 Overview
-Text
+In general, our application consist of two main layers: backend and frontend. However, each is split into some sublayers. Although, the frontend is mainly focussed on displaying data, it also handles the performed action of our FLUX architecture. The backend on the other side, takes care of the store and the webapp's dispatcher. The whole process is shown in the picture below:
+![PiXS architecture](https://raw.githubusercontent.com/se-pixs/docs/main/architecture/architecture.svg)
+
+The process starts with the user requesting data from our webapp. This initial request is handled by the dispatcher (1a) which indirectly updates the view (3) via the action store (2a). This updated view is then sent to the client (4). Later, when the user wants to manipulate an image, the process changes a bit. The initial request to the dispatcher is now replaced by a request directed by an action (1b). The flow of data is, therefore, one-directional. In the end, the user only interacts with the view component.
 
 ### 5.2 Architecturally Significant Design Packages
 Text
