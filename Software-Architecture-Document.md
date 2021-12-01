@@ -98,6 +98,11 @@ Text
 ## 6. Process View
 
 ## 7. Deployment View
+Although this project hasn't been deployed yet, there is a plan for deploying it. It can be seen in the following image:
+
+![PiXS deployment](https://raw.githubusercontent.com/se-pixs/docs/main/architecture/deployment-view.svg)
+
+The image depicts that we want to deploy the application in several containers. This is because of its easiness in handling each application. These containers will be publicly reachable through an Nginx endpoint. It will additionally server as reverse proxy. 
 
 ## 8. Implementation View
 ### 8.1. Overview
