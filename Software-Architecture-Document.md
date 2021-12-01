@@ -21,6 +21,8 @@ This document describes the architecture of the PiXS project.
 | tbd         | to be determined                                |
 | UCD         | Use Case Diagram                                |
 | webapp      | Web Application                                 |
+| SPA         | Single page application                                 |
+
 
 ### 1.4 References
 | Title | Date | Publishing organization |
@@ -33,11 +35,27 @@ This document describes the architecture of the PiXS project.
 | [UC split landscape photo](https://github.com/se-pixs/docs/wiki/Use-Case:-Split-panorama-image-for-Instagram) | 01.12.2021 | PiXS |
 | [UC upload image](https://github.com/se-pixs/docs/wiki/Use-Case:-Upload-image) | 01.12.2021 | PiXS |
 | [FLUX](https://github.com/facebook/flux) | 01.12.2021 | PiXS |
+| [NextJS](https://nextjs.org/) | 01.12.2021 | Vercel |
+| [React](https://reactjs.org/) | 01.12.2021 | Facebook |
 
 ### 1.5 Overview
 This document contains the architectural representation, goals and constraints as well as the logical, deployment, implementation and data views.
 
 ## 2. Architectural Representation
+This project uses the FLUX architecture for backend and frontend. FLUX is an architecture designed by Facebook for creating SPAs. In some ways, it is an extension to the MVC architecture pattern. 
+As shown in the picture below, it consist of 4 different parts.
+1. **Action**:
+An action is an object which contains all information necessary to do that action. In the context of our application, such an action could be uploading an image.
+
+2. **Store**:
+The store is FLUX's equivalent to MVC's model part. In simple words, it manages the application's state as well as the data which is used. Furthermore, it is responsible for handling data changes.
+
+3. **Dispatcher**:
+The dispatcher can be seen as the main controller in an application. It's responsible for broadcasting actions/events to all registered stores.
+
+4. **View**:
+The view is the visual part of an application - the user interface. In this project, this is done with the NextJS framework, which is based on ReactJS.
+
 ![Flux architecture](https://raw.githubusercontent.com/facebook/flux/main/img/flux-diagram-white-background.png "FLUX architecture")
 
 ## 3. Architectural Goals and Constraints
