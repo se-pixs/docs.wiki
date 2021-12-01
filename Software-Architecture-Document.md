@@ -116,7 +116,9 @@ In general, our application consist of two main layers: backend and frontend. Ho
 The process starts with the user requesting data from our webapp. This initial request is handled by the dispatcher (1a) which indirectly updates the view (3) via the action store (2a). This updated view is then sent to the client (4). Later, when the user wants to manipulate an image, the process changes a bit. The initial request to the dispatcher is now replaced by a request directed by an action (1b). The flow of data is, therefore, one-directional. In the end, the user only interacts with the view component.
 
 ### 5.2 Architecturally Significant Design Packages
-Text
+On this section you can find our class diagrams for the backend. For obvious reasons the complete frontend fulfills the controller tasks of the application. But the frontend also responsible for creating action requests. 
+In the backend the action collection part and the image entity represents the store part of the FLUX application. The executor class is responsible for all tasks regarding the dispatcher.
+Here you can find the class diagramms for ![backend](https://github.com/se-pixs/docs/blob/main/class-diagrams/class-diagram-Backend.drawio.svg) and ![frontend](https://github.com/se-pixs/docs/blob/main/class-diagrams/class-diagram-frontend.drawio.svg)
 
 ## 6. Process View
 
