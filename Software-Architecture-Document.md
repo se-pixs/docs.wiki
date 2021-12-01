@@ -27,11 +27,36 @@
 ## 1. Introduction
 ### 1.1 Purpose
 This document provides an overview of our software architecture. With several architectural views it depicts different aspects of the system. It is intended to capture and convey the significant architectural decisions which have been made for the system. 
-This document describes the architecture of the PiXS project.
 
 ### 1.2 Scope
+This document describes the architecture of the PiXS project.
+
+
 ### 1.3 Definitions, Acronyms and Abbreviations
+| Abbrevation | Explanation                                     |
+| ----------- | ----------------------------------------------- |
+| SRS         | Software Requirements Specification             |
+| API         | Application Programming Interface               |
+| MVC         | Model View Controller                           |
+| FLUX        | extended MVC software architecture from Facebook|
+| REST        | Representational State Transfer                 |
+| UC          | Use Case                                        |
+| n/a         | not applicable                                  |
+| tbd         | to be determined                                |
+| UCD         | Use Case Diagram                                |
+| webapp      | Web Application                                 |
+
 ### 1.4 References
+| Title | Date | Publishing organization |
+| --------------- | --- | ------------------------------------ |
+| [Blog](https://seproject9463912.wordpress.com/) | 01.12.2021 | PiXS |
+| [GitHub](https://github.com/se-pixs) | 01.12.2021 | PiXS |
+| [UC convert to/from jpeg](https://github.com/se-pixs/docs/wiki/Use-Case:-Convert-to-from-jpeg) | 01.12.2021 | PiXS |
+| [UC convert to low poly](https://github.com/se-pixs/docs/wiki/Use-Case:-Convert-to-low-polygon-art) | 01.12.2021 | PiXS |
+| [UC download image](https://github.com/se-pixs/docs/wiki/Use-Case:-Download-image) | 01.12.2021 | PiXS |
+| [UC split landscape photo](https://github.com/se-pixs/docs/wiki/Use-Case:-Split-panorama-image-for-Instagram) | 01.12.2021 | PiXS |
+| [UC upload image](https://github.com/se-pixs/docs/wiki/Use-Case:-Upload-image) | 01.12.2021 | PiXS |
+
 ### 1.5 Overview
 
 ## 2. Architectural Representation
