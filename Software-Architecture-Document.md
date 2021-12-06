@@ -83,7 +83,7 @@ The view is the visual part of an application - the user interface. In this proj
 ![Flux architecture](https://facebook.github.io/flux/img/overview/flux-simple-f8-diagram-with-client-action-1300w.png "FLUX architecture")
 
 ## 3. Architectural Goals and Constraints
-Our architecture is designed to be as dynamic as possible. For that reason both the backend and frontend will be hosted seperately from each other and all possible actions will be defined in a json format.
+Our architecture is designed to be as dynamic as possible. For that reason both the backend and frontend will be hosted seperately from each other and all possible actions will be defined in a JSON format.
 
 The frontend where all the interaction with the user take place, is developed with the JavaScript library NextJS and is also responsible for sending the actions selected by the user to our backend.
 
@@ -91,25 +91,25 @@ Our backend, which handles all the actions received from the frontend (including
 
 ![Architecture overview](https://github.com/se-pixs/docs/blob/main/architecture/sad-basic-architecture.svg)
 
-As already mentioned the allowed actions are defined in a json format which includes all relevant parameters of the action for the frontend, e.g name of the action, description, api route to call the action and the input parameters. 
-When a user accesses our index page, the frontend first request the action json from the backend and then display all received action dynamically including each input parameter than be tuned by the user (f.e. colorpicker, slider or valuefield). 
+As already mentioned the allowed actions are defined in a JSON format which includes all relevant parameters of the action for the frontend, e.g. name of the action, description, API route to call the action and the input parameters. 
+When a user accesses our index page, the frontend first request the action JSON from the backend and then display all received action dynamically including each input parameter than be tuned by the user (f.e. colorpicker, slider or valuefield). 
 
-This give us the ability to simply add another action by adding an action json or disable an action by removing it from the json configuration. We can also change the underlying python implementation e.g. for performance improvements of the action without changing anything in the frontend. The json configuration also helps in the backend to validate the parameters sended with the action.
+This give us the ability to simply add another action by adding an action JSON or disable an action by removing it from the JSON configuration. We can also change the underlying python implementation e.g. for performance improvements of the action without changing anything in the frontend. The JSON configuration also helps in the backend to validate the parameters sent with the action.
 
-Because no permanent Data is stored no authentification is necessary.
+Because no permanent Data is stored, no authentification is necessary.
 
-Despite that our application is intended mainly to be accessed through our own instance, it is of course possible for everyone to set up their own instance. For that you only need to create an python virtual environment or conda environment. After that you need to install the depencies defined in the requirements.txt in the backend and migrate/start the django app. After that you need to clone the frontend repo with all the required packages and start the NextJS app.
+Despite that our application is intended mainly to be accessed through our own instance, it is of course possible for everyone to set up their own instance. For that, you only need to create a python virtual environment or conda environment. After that, you need to install the dependencies defined in the requirements.txt in the backend and migrate/start the django app. After that you need to clone the frontend repo with all the required packages and start the NextJS app.
 
 ## 4. Use-Case View
 Below, you can see our UCD.
 ![Use case diagram](https://raw.githubusercontent.com/se-pixs/docs/main/ucd/ucd-srs.drawio.svg)
 
 ### 4.1 Use-Case Realizations
-Every use case is specified by a corresponding FLUX action in the backend. As the communication between the frontend and backend happens via JSON, these actions are also defined in the JSON format. For further information of how each use case is defined, please refer to our [SRS](https://github.com/se-pixs/docs/wiki/Software-Requirements-Specification).
+Every use case is specified by a corresponding FLUX action in the backend. As the communication between the frontend and backend happens via JSON, these actions are also defined in the JSON format. For further information on how each use case is defined, please refer to our [SRS](https://github.com/se-pixs/docs/wiki/Software-Requirements-Specification).
 
 ## 5. Logical View
 ### 5.1 Overview
-In general, our application consist of two main layers: backend and frontend. However, each is split into some sublayers. Although, the frontend is mainly focussed on displaying data, it also handles the performed action of our FLUX architecture. The backend on the other side, takes care of the store and the webapp's dispatcher. The whole process is shown in the picture below:
+In general, our application consist of two main layers: backend and frontend. However, each is split into some sublayers. Although, the frontend is mainly focussed on displaying data, it also handles the performed action of our FLUX architecture. The backend, on the other side, takes care of the store and the webapp's dispatcher. The whole process is shown in the picture below:
 
 ![PiXS architecture](https://raw.githubusercontent.com/se-pixs/docs/main/architecture/architecture.svg)
 
@@ -117,12 +117,12 @@ The process starts with the user requesting data from our webapp. This initial r
 
 ![PiXS architecture](https://raw.githubusercontent.com/se-pixs/docs/main/architecture/json-view-parsing.svg)
 
-Due to the fact, that we have several actions which can be performed to manipulate an image, we decided to automate this process. In general, each manipulation actions needs some user input e.g. the file format in which an image should be exported or the intensity of a property. This so-called *configurations section* is generated automatically with data from the backend server - a FLUX action. As already mentioned, the action store sits in the backend and stores any data concerning the available FLUX actions. In the context of our webapp, these FLUX actions are single image manipulations. These actions are immutable JSON documents which are server to the frontend on request. At first, a client makes a request for an action by choosing it from the webapp's sidebar. Then, several things happen in the backend which, finally, leads to the action store (1). The action store then sends the data for the requested action to the frontend. The frontend has a parser for this data (2). This parser then generates a view component from this action data by requesting several other view components (3a) and putting them all together (3b). This combined view is then send to a parent view to insert these configurations view into the webapp's user interface (4). In the end, the view data is sent to the client which, then, can give some user input for an action. 
+Due to the fact, that we have several actions which can be performed to manipulate an image, we decided to automate this process. In general, each manipulation action need some user input e.g. the file format in which an image should be exported or the intensity of a property. This so-called *configurations section* is generated automatically with data from the backend server - a FLUX action. As already mentioned, the action store sits in the backend and stores any data concerning the available FLUX actions. In the context of our webapp, these FLUX actions are single image manipulations. These actions are immutable JSON documents which are server to the frontend on request. At first, a client makes a request for an action by choosing it from the webapp's sidebar. Then, several things happen in the backend which, finally, leads to the action store (1). The action store then sends the data for the requested action to the frontend. The frontend has a parser for this data (2). This parser then generates a view component from this action data by requesting several other view components (3a) and putting them all together (3b). This combined view is then sent to a parent view to insert these configurations view into the webapp's user interface (4). In the end, the view data is sent to the client which, then, can give some user input for an action. 
 
 ### 5.2 Architecturally Significant Design Packages
-On this section you can find our class diagrams for the backend. For obvious reasons the complete frontend fulfills the controller tasks of the application. But the frontend also responsible for creating action requests. 
-In the backend the action collection part and the image entity represents the store part of the FLUX application. The executor class is responsible for all tasks regarding the dispatcher.
-Here you can find the class diagramms for the backend and frontend:
+On this section, you can find our class diagrams for the backend. For obvious reasons, the complete frontend fulfills the controller tasks of the application. But the frontend also responsible for creating action requests. 
+In the backend, the action collection part and the image entity represents the store part of the FLUX application. The executor class is responsible for all tasks regarding the dispatcher.
+Here you can find the class diagrams for the backend and frontend:
 
 ![backend](https://github.com/se-pixs/docs/blob/main/class-diagrams/class-diagram-Backend.drawio.svg)
 
