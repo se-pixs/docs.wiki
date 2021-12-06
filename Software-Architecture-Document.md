@@ -67,7 +67,7 @@ This document contains the architectural representation, goals and constraints a
 
 ## 2. Architectural Representation
 This project uses the FLUX architecture for backend and frontend. FLUX is an architecture designed by Facebook for creating SPAs. In some ways, it is an extension to the MVC architecture pattern. 
-As shown in the picture below, it consist of 4 different parts.
+As shown in the picture below, it consists of 4 different parts.
 1. **Action**:
 An action is an object which contains all information necessary to do that action. In the context of our application, such an action could be uploading an image.
 
