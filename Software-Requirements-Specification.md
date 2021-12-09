@@ -124,9 +124,8 @@ Backend:
 
 Frontend:
 
-- ReactJS with Typescript
-- Bootstrap
-- SASS
+- NextJs with Typescript
+- TailwindCSS
 
 IDE:
 
@@ -256,7 +255,7 @@ The application will have a high test coverage and all image manipulation functi
 
 In order to create a modern and easy-to-use design for both the user interface and the architecture of the application, the functionalities are kept as modular as possible.
 
-Since we are programming a web application, we have chosen TypeScript as the programming language for the frontend. For the simple design of the website we use Bootstrap and SASS. In the backend we will rely on Django with Python and use Anaconda as package manager. The supported platform will be a variety of popular web browsers:
+Since we are programming a web application, we have chosen TypeScript as the programming language for the frontend. For the simple design of the website we use TailwindCSS. In the backend we will rely on Django with Python and use Anaconda as package manager. The supported platform will be a variety of popular web browsers:
 
 - Google Chrome
 - Firefox
