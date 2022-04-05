@@ -120,7 +120,7 @@ The technologies we use are:
 Backend:
 
 - Django with Python
-- Anaconda as package manage
+- Anaconda as package manager
 
 Frontend:
 
