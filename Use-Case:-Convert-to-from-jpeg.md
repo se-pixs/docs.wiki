@@ -31,7 +31,7 @@ One functionality of our software is to convert images to jpeg or png format.
 
 ### 2.1.3 Narrative
 
-[Link to `.feature` file](https://github.com/se-pixs/docs/blob/main/narratives/features/convert_from_to_jpeg.feature)
+[Link to `.feature` file](https://github.com/se-pixs/frontend/blob/main/features/convert_to_from_jpeg.feature)
 
 ## 2.2 Alternative Flows
 
