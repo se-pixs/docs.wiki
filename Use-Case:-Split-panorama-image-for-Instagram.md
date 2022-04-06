@@ -32,7 +32,7 @@ how the image will be cropped by positioning a frame over the original image.
 ![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/Preview-IG-pano-split.png)
 
 ### 2.1.3 Narrative
-[Link to `.feature` file]()
+[Link to `.feature` file](https://github.com/se-pixs/frontend/blob/main/features/ig_pano_split.feature)
 
 ## 2.2 Alternative Flows
 
