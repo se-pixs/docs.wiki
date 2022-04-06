@@ -27,11 +27,11 @@ Therefore, the process of downloading images has to be planned and implemented i
 
 ### 2.1.3 Narrative
 
-[link to .feature file](https://github.com/se-pixs/frontend/blob/dev/features/download_image.feature)
+[link to .feature file](https://github.com/se-pixs/frontend/blob/main/features/download_image.feature)
 
 ## 2.2 Alternative Flows
 
-All alternative activity flows are aleady described above. Only when the backend loses the image to download or the client loses connection to the server the action will not be successfull.
+All alternative activity flows are already described above. Only when the backend loses the image to download or the client loses connection to the server the action will not be successful.
 
 # 3 Special Requirements
 
