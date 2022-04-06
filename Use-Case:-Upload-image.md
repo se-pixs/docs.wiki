@@ -30,7 +30,7 @@ Every user needs to upload an image before using our software. Therefore, this s
 
 ### 2.1.3 Narrative
 
-[Link to `.feature` file](https://github.com/se-pixs/docs/blob/main/narratives/features/upload_image.feature)
+[Link to `.feature` file](https://github.com/se-pixs/frontend/blob/main/features/upload_image.feature)
 
 ## 2.2 Alternative Flows
 
