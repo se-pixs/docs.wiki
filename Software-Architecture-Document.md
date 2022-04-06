@@ -1,27 +1,27 @@
 # PiXS - Software Architecture Document
 
 - [PiXS - Software Architecture Document](#pixs---software-architecture-document)
-  * [1. Introduction](#1-introduction)
-    + [1.1 Purpose](#11-purpose)
-    + [1.2 Scope](#12-scope)
-    + [1.3 Definitions, Acronyms and Abbreviations](#13-definitions--acronyms-and-abbreviations)
-    + [1.4 References](#14-references)
-    + [1.5 Overview](#15-overview)
-  * [2. Architectural Representation](#2-architectural-representation)
-  * [3. Architectural Goals and Constraints](#3-architectural-goals-and-constraints)
-  * [4. Use-Case View](#4-use-case-view)
-    + [4.1 Use-Case Realizations](#41-use-case-realizations)
-  * [5. Logical View](#5-logical-view)
-    + [5.1 Overview](#51-overview)
-    + [5.2 Architecturally Significant Design Packages](#52-architecturally-significant-design-packages)
-  * [6. Process View](#6-process-view)
-  * [7. Deployment View](#7-deployment-view)
-  * [8. Implementation View](#8-implementation-view)
-    + [8.1. Overview](#81-overview)
-    + [8.2. Layers](#82-layers)
-  * [9. Data View](#9-data-view)
-  * [10. Size and Performance](#10-size-and-performance)
-  * [11. Quality](#11-quality)
+  - [1. Introduction](#1-introduction)
+    - [1.1 Purpose](#11-purpose)
+    - [1.2 Scope](#12-scope)
+    - [1.3 Definitions, Acronyms and Abbreviations](#13-definitions-acronyms-and-abbreviations)
+    - [1.4 References](#14-references)
+    - [1.5 Overview](#15-overview)
+  - [2. Architectural Representation](#2-architectural-representation)
+  - [3. Architectural Goals and Constraints](#3-architectural-goals-and-constraints)
+  - [4. Use-Case View](#4-use-case-view)
+    - [4.1 Use-Case Realizations](#41-use-case-realizations)
+  - [5. Logical View](#5-logical-view)
+    - [5.1 Overview](#51-overview)
+    - [5.2 Architecturally Significant Design Packages](#52-architecturally-significant-design-packages)
+  - [6. Process View](#6-process-view)
+  - [7. Deployment View](#7-deployment-view)
+  - [8. Implementation View](#8-implementation-view)
+    - [8.1. Overview](#81-overview)
+    - [8.2. Layers](#82-layers)
+  - [9. Data View](#9-data-view)
+  - [10. Size and Performance](#10-size-and-performance)
+  - [11. Quality](#11-quality)
 
 ## 1. Introduction
 ### 1.1 Purpose
@@ -45,6 +45,7 @@ This document describes the architecture of the PiXS project.
 | UCD         | Use Case Diagram                                |
 | webapp      | Web Application                                 |
 | SPA         | Single page application                         |
+| JSON        | Java Script Object Notation                     |
 
 
 ### 1.4 References
@@ -83,7 +84,7 @@ The view is the visual part of an application - the user interface. In this proj
 ![Flux architecture](https://facebook.github.io/flux/img/overview/flux-simple-f8-diagram-with-client-action-1300w.png "FLUX architecture")
 
 ## 3. Architectural Goals and Constraints
-Our architecture is designed to be as dynamic as possible. For that reason both the backend and frontend will be hosted seperately from each other and all possible actions will be defined in a JSON format.
+Our architecture is designed to be as dynamic as possible. For that reason both the backend and frontend will be hosted seperately from each other and all possible actions will be defined in a JSON format which is further explained in section [9. Data View](#9-data-view).
 
 The frontend where all the interaction with the user take place, is developed with the JavaScript library NextJS and is also responsible for sending the actions selected by the user to our backend.
 
@@ -135,7 +136,7 @@ Although this project hasn't been deployed yet, there is a plan for deploying it
 
 ![PiXS deployment](https://raw.githubusercontent.com/se-pixs/docs/main/architecture/deployment-view.svg)
 
-The image depicts that we want to deploy the application in several containers. This is because of its easiness in handling each application. These containers will be publicly reachable through an Nginx endpoint. It will additionally server as reverse proxy. 
+The image depicts that we want to deploy the application in several containers. This is because of its easiness in handling each application. These containers will be publicly reachable through an Nginx endpoint. It will additionally serve as reverse proxy. 
 
 ## 8. Implementation View
 n/a
@@ -148,6 +149,39 @@ n/a
 
 ## 9. Data View
 As already mentioned in [3. Architectural Goals and Constraints](#3-architectural-goals-and-constraints) no data is saved permanently. The uploaded images are saved by using the filesystem of the host and are only associated with the session ID.
+However the possible actions of a PiXS instance and their parameters are defined within multiple JSON files. These JSON files are stored and served to the frontend through the Backend. 
+Each action has their own distinct JSON file, describing the action and its parameters. Each action JSON contains at least a unqiue name, a display name, a description and a path used to request to execute the action. Furthermore the action JSON contains a `parameters` object which includes arrays for all PiXS supported input types. These arrays can be empty if no input is required. The PiXS supported input types are also defined as JSON objects, containing at least a unique name regarding the other inputs of the action and a description. Each input object also contains a value object which defines e.g. the default value or the minimum and maximum of the input, depending on the input type. A simple example for a action JSON file is shown below:
+```json
+{
+  "name": "exampleAction",
+  "displayName": "example action",
+  "description": "executes an example action",
+  "path": "/execute/exampleAction",
+  "parameters": {
+    "valuefields": [{
+        "name": "exampleInput",
+        "description": "example Input for example action",
+        "value": {
+          "type": "integer",
+          "default": "420"
+        }
+      }
+    ],
+    "colorpickers": [],
+    "sliders": [],
+  }
+}
+```
+As a PiXS backend instance can be started in developement or production mode, different action can included for each mode. The included actions are also defined in a JSON file. The JSON file includes a `title`, a `description` and arrays `initAction`, `baseAction` and `customActions`. The `title` and `description` are self-explanatory while the `initAction` defines the action which are allowed even when the app is accessed with no previously existing session. The `baseAction` defines the actions which must exist in every PiXS instance and are only allowed when the app is accessed with a previously existing valid session. The `customAction` defines the actions which are allowed when the app is accessed with a previously existing valid session but which are optional to include. Only the the actions which are included in one of the three arrays will be available to the user. A simple example for a JSON file to include actions is shown below:
+```json
+{
+  "title": "Example actions",
+  "description": "Actions that can be performed on a example instance",
+  "initActions": ["upload"],
+  "baseActions": ["download"],
+  "customActions": ["customAction1","customAction2","customAction3"]
+}
+```
 
 ## 10. Size and Performance
 n/a
