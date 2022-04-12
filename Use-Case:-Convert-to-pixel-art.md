@@ -52,4 +52,4 @@ In order to use the convert to pixel art action the user must upload an image.
 
 # 6 Extension Points
 
-Because the action convert to low poly art is an image editing actions itself the only extension would be to support other file formats than `PNG` or `JPEG`.
+Because the action convert to pixel art is an image editing actions itself the only extension would be to support other file formats than `PNG` or `JPEG`.
