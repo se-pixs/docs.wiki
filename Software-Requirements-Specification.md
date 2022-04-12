@@ -143,12 +143,12 @@ Project Management:
 This section explains the different use cases of our application.
 We plan to implement:
 
-- 3.1.1 Image resizing
+- 3.1.1 [Image resizing](https://github.com/se-pixs/docs/wiki/Use-Case:-Resize-Image)
 - 3.1.2 Image file size reduction
 - 3.2.3 [Split landscape photo into 1080 x 1080 Instagram resolution](https://github.com/se-pixs/docs/wiki/Use-Case:-Split-panorama-image-for-Instagram)
 - 3.1.4 [Image filetype conversion between png/jpeg](https://github.com/se-pixs/docs/wiki/Use-Case:-Convert-to-from-jpeg)
 - 3.1.5 [Converting Images to low poly](https://github.com/se-pixs/docs/wiki/Use-Case:-Convert-to-low-polygon-art)
-- 3.1.6 Converting images to pixelart
+- 3.1.6 [Converting images to pixelart](https://github.com/se-pixs/docs/wiki/Use-Case:-Convert-to-pixel-art)
 - 3.1.7 Memetext insertion
 - 3.1.8 Image up & down scaling
 - 3.1.9 [Upload image file](https://github.com/se-pixs/docs/wiki/Use-Case:-Upload-image)
