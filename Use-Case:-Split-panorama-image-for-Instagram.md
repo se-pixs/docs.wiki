@@ -24,12 +24,13 @@ how the image will be cropped by positioning a frame over the original image.
 ![Organization Application Activity Diagram](https://github.com/se-pixs/docs/blob/main/ucd/diagrams/ucd-activity_diagram_igpanosplit.drawio.svg)
 
 ### 2.1.2 Mock-up
-![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/1Start.png)
-![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/2Dragging-Image.png)
-![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/3Uploading.png)
-![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/4.7Loading-Action-IG-pano-split.png)
-![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/5Process.png)
-![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/Preview-IG-pano-split.png)
+
+![Start Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/1Start.png)
+![Dragging Image Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/2Dragging-Image.png)
+![Uploading Image Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/3Uploading.png)
+![Loading Action Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/4.7Loading-Action-IG-pano-split.png)
+![Process Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/5Process.png)
+![Preview Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/6Preview.png)
 
 ### 2.1.3 Narrative
 [Link to `.feature` file](https://github.com/se-pixs/frontend/blob/main/features/ig_pano_split.feature)
