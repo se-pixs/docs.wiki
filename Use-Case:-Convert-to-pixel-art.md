@@ -26,7 +26,7 @@ One functionality of our software is to convert images to a pixel art version of
 ![Start Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/1Start.png)
 ![Dragging Image Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/2Dragging-Image.png)
 ![Uploading Image Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/3Uploading.png)
-![Loading Action Wireframe](TODO)
+![Loading Action Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/4.2Loading-Action-Pixel-Art.png)
 ![Process Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/5Process.png)
 ![Preview Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/6Preview.png)
 
