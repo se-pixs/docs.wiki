@@ -19,7 +19,7 @@ One functionality of our software is to reverse other previous executed actions.
 
 ### 2.1.1 Activity Diagram
 
-![Organization Application Activity Diagram](https://github.com/se-pixs/docs/blob/main/ucd/diagrams/ucd-activity_diagram_general.drawio.svg)
+![Organization Application Activity Diagram](https://github.com/se-pixs/docs/blob/main/ucd/diagrams/ucd-activity_diagram_reverse.drawio.svg)
 
 ### 2.1.2 Mock-up
 
