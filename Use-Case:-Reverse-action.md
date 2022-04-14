@@ -1,20 +1,20 @@
 # 1 Convert to pixel art
 
-Converting an already uploaded image to pixel art
+Reverse a previous executed action by restoring the previous state of the uploaded 
 
 ## 1.1 Brief Description
 
-One functionality of our software is to convert images to a pixel art version of itself. This action may need some very time intensive calculations and therefore can take a while before finishing. The number of pixels can be adjusted by the user.
+One functionality of our software is to reverse other previous executed actions. This action will be very quick as it just restores the previous state of the images. No further configuration is needed.
 
 # 2 Flow of Events
 
 ## 2.1 Basic Flow
 
 - The user uploads an image to the server.
-- The user chooses the convert to pixel art action.
-- The user adjusts the configurations as required.
-- A progress bar indicates that the image is processed.
-- On success of the routine, the progress bar will disappear and the processed image will be displayed to the user. The user can then decide whether he wants to download the processed images or wants to continue  editing.
+- The user executes one or multiple actions
+- The user chooses the reverse action.
+- A progress bar indicates that the previous state is restored
+- On success of the routine, the progress bar will disappear and the restored state will be displayed to the user. The user can then decide whether he wants to download the restored image or wants to continue editing.
 - On failure, an warning will be shown to the user, the server will log the error and the user can upload a new image or try again.
 
 ### 2.1.1 Activity Diagram
@@ -36,15 +36,15 @@ One functionality of our software is to convert images to a pixel art version of
 
 ## 2.2 Alternative Flows
 
-All alternative activity flows are already described above. If an error occurred during the execution of the action convert image to pixel art, the action will be aborted and the error will be logged by the backend for further investigation.
+All alternative activity flows are already described above. If an error occurred during the execution of the reverse action, the action will be aborted and the error will be logged by the backend for further investigation.
 
 # 3 Special Requirements
 
-This process only needs one special requirements which is an already uploaded image in either `PNG` or `JPEG` file format. Otherwise the action will not be executed.
+This process only needs one special requirements which is an already uploaded image in either `PNG` or `JPEG` file format. Otherwise the action will not be executed. Also not all previous states will be saved and therefore after a certain amount of reverse actions the state will remain in the current state.
 
 # 4 Preconditions
 
-In order to use the convert to pixel art action the user must upload an image.
+In order to use the reverse action the user must upload an image.
 
 # 5 Postconditions
 
@@ -52,4 +52,4 @@ In order to use the convert to pixel art action the user must upload an image.
 
 # 6 Extension Points
 
-Because the action convert to pixel art is an image editing actions itself the only extension would be to support other file formats than `PNG` or `JPEG`.
+Because the reverse action only restores the previous state and is therefore independent from the file format, no further extension point exists, as new supported file formats will not have an impact on the execution of the action.
