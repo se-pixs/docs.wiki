@@ -19,7 +19,7 @@ One functionality of our software is to convert images to jpeg or png format.
 
 ### 2.1.1 Activity Diagram
 
-![Organization Application Activity Diagram](https://github.com/se-pixs/docs/blob/main/ucd/diagrams/ucd-activity_diagram_convert_to_from_jpeg.drawio.svg)
+![Organization Application Activity Diagram](https://github.com/se-pixs/docs/blob/main/ucd/diagrams/ucd-activity_diagram_general.drawio.svg)
 
 ### 2.1.2 Mock-up
 
