@@ -18,8 +18,7 @@ One functionality of our software is to convert images to a pixel art version of
 - On failure, an warning will be shown to the user, the server will log the error and the user can upload a new image or try again.
 
 ### 2.1.1 Activity Diagram
-
-![Organization Application Activity Diagram](https://github.com/se-pixs/docs/blob/main/ucd/diagrams/ucd-activity_diagram_compress_image.drawio.svg)
+![Organization Application Activity Diagram](https://github.com/se-pixs/docs/blob/main/ucd/diagrams/ucd-activity_diagram_general.drawio.svg)
 
 ### 2.1.2 Mock-up
 
