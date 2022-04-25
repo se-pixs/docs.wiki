@@ -19,6 +19,7 @@ Or the user provides a value that represents the output filesize in percent by a
 
 
 ### 2.1.1 Activity Diagram
+![Organization Application Activity Diagram](https://github.com/se-pixs/docs/blob/main/ucd/diagrams/ucd-activity_diagram_compress_image.drawio.svg)
 
 ### 2.1.2 Mock-up
 
