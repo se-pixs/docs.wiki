@@ -22,6 +22,13 @@ Or the user provides a value that represents the output filesize in percent by a
 ![Organization Application Activity Diagram](https://github.com/se-pixs/docs/blob/main/ucd/diagrams/ucd-activity_diagram_compress_image.drawio.svg)
 
 ### 2.1.2 Mock-up
+![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/1Start.png)
+![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/2Dragging-Image.png)
+![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/3Uploading.png)
+![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/Loading-Action-Compressing%20(1).png)
+![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/5Process.png)
+
+https://github.com/se-pixs/docs/blob/main/ucd/wireframe/Loading-Action-Compressing%20(1).png
 
 ### 2.1.3 Narrative
 
