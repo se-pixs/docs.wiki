@@ -19,7 +19,7 @@ Therefore, the process of downloading images has to be planned and implemented i
 
 ### 2.1.1 Activity Diagram
 
-![Download Image UCD](https://github.com/se-pixs/docs/blob/main/ucd/diagrams/ucd-activity_diagram_general.drawio.svg)
+![Download Image UCD](https://github.com/se-pixs/docs/blob/main/ucd/diagrams/ucd-activity_diagram_download.drawio.svg)
 
 ### 2.1.2 Mock-up
 
