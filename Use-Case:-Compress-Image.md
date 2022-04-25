@@ -28,8 +28,6 @@ Or the user provides a value that represents the output filesize in percent by a
 ![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/Loading-Action-Compressing%20(2).png)
 ![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/5Process.png)
 
-https://github.com/se-pixs/docs/blob/main/ucd/wireframe/Loading-Action-Compressing%20(1).png
-
 ### 2.1.3 Narrative
 
 ## 2.2 Alternative Flows
