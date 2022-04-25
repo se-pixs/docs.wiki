@@ -160,9 +160,9 @@ For each of the use cases the user has to upload an image of his choice.
 
 With this feature, a user can change the resolution of a given image. Two input fields, for height and width, define the target resolution. After these are filled in, a frame, representing the entered values, will be displayed on top of the upladed image. By positioning this frame, the user has the ability to adjust which area will be the output, as a change of the resolution might require image parts to be cut off as a consequence of a changed aspect ratio. Finally, the inputs are confirmed by the user and the processed image is offered as a download.
 
-#### 3.1.2 Image file size reduction
+#### 3.1.2 Compress Image
 
-To fit with the file size requirements on different occations when it comes to uploading images, we offer this feature by making use of lossy file compression. The user adjustes a slider in between the values of zero and one hundred. The provided value is the target file size in percent relative to the original file size. The user confirms the selected percentage. Then the processed image is offered as a download.
+To fit with the file size confinements on various occasions when it comes to uploading images to an internet plattform, we offer this feature by making use of lossy or lossless file compression. It's the users choice which form of compression will be applied.
 
 #### 3.2.3 Split landscape photo into 1080 x 1080 Instagram resolution
 
