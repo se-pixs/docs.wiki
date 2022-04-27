@@ -119,11 +119,9 @@ This document is intended for developers and product engineers. As unit tests ma
 
 ## 2. Evaluation Mission and Test Motivation
 
-[Provide an overview of the mission and motivation for the testing that will be conducted in this iteration.]
-
 ### 2.1 Background
 
-Testing as a process is especially important for larger projects. 
+Testing as a process is especially important for larger projects. With time, the codebase becomes more and more complex and the probability of bugs and issues increases. At this point, unit testing takes in a special role as it tests the minimal objects/units of a project. This is of importance for a system to ensure the stability of single components. This projects works with a rather dynamic architecture - therefore, testing the system holistically would not bring many benefits. For this it is more logical to use unit tests ...
 tbd 
 
 [Provide a brief description of the background surrounding why the test effort defined by this Test Plan will be undertaken. Include information such as the key problem being solved, the major benefits of the solution, the planned architecture of the solution, and a brief history of the project. Where this information is defined in other documents, you can include references to those other more detailed documents if appropriate. This section should only be about three to five paragraphs in length.]
