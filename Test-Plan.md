@@ -80,14 +80,11 @@ This Test Plan for Vaultionizer supports the following objectives:
 
 ### 1.2 Scope
 
-[Describe the levels of testing (for example, Unit, Integration, or System, and the types of testing (such as Functionality, Usability, Reliability, Performance, and Supportability) that will be addressed by this Test Plan. It is also important to provide a general indication of significant areas that will be excluded from scope, especially where the intended audience might otherwise reasonably assume the inclusion of those areas. 
-Note: Avoid placing detail here that you will repeat in sections 3, Target Test Items, and 4, Outline of Planned Tests.]
+The scope of this test plan comprises the unit testing of simple functionalities of our project as well as the stability of the system. This means mainly functional parts of the application are tested rather than performance oder usability driven ones. Moreover, mostly frontend related issues are addressed by this. 
 
 ### 1.3 Intended Audience
 
-[Provide a brief description of the audience for whom you are writing the Test Plan. This helps readers of your document identify whether it is a document intended for their use, and helps prevent the document from being used inappropriately.
-Note: The document style and content often alters in relation to the intended audience.
-This section should only be about three to five paragraphs in length.]
+This document is intended for developers and product engineers. As unit tests mainly ensure the stability of a system's functionalities, developers and other specified people need to be informed about them.
 
 ### 1.4 Document Terminology and Acronyms
 
@@ -98,6 +95,7 @@ This section should only be about three to five paragraphs in length.]
 | API  | Application Programmable Interface  |
 | CI   | Continuous Integration              |
 | CD   | Continuous Delivery/Deployment      |
+| JSON | JavaScript Object Notation          |
 | n/a  | not applicable                      |
 | SRS  | Software Requirements Specification |
 | tbd  | to be determined                    |
@@ -107,22 +105,16 @@ This section should only be about three to five paragraphs in length.]
 
 ### 1.5  References
 
-[This subsection provides a list of the documents referenced elsewhere within the Test Plan. Identify each document by title, version (or report number if applicable), date, and publishing organization or original author. Avoid listing documents that are influential but not directly referenced. Specify the sources from which the "official versions" of the references can be obtained, such as intranet UNC names or document reference codes. This information may be provided by reference to an appendix or to another document.]
-
 | Title                                                                   | Date       | Publishing organization   |
 | ------------------------------------------------------------------------|:----------:| ------------------------- |
-| [Blog]()                                                                | Oct. 2018  |                  |
-| [GitHub Repository]()                                                   | Oct. 2018  |                  |
-| [UC1 XX](../use_cases/UC1_XX.md)                                        | Oct. 2018  |                  |
-| [UC2 XX](../use_cases/UC2_XX.md)                                        | Oct. 2018  |                  |
-| [UC3 XX](../use_cases/UC3_XX.md)                                        | Oct. 2018  |                  |
-| [Test Plan](./TestPlan.md)                                              | Apr. 2019  |                  |
-| [SRS](../SoftwareRequirementsSpecification.md)                          | Oct. 2018  |                  |
-| [SAD](../SoftwareArchitectureDocument.md)                               | Oct. 2018  |                  |
-
-### 1.6 Document Structure
-
-[This subsection outlines what the rest of the Test Plan contains and gives an introduction to how the rest of the document is organized. This section may be eliminated if a Table of Contents is used.]
+| [Blog](https://seproject9463912.wordpress.com)                          | Oct. 2021  |                  |
+| [GitHub Organisation](https://github.com/se-pixs)                       | Oct. 2021  |                  |
+| [UC1 XX](../use_cases/UC1_XX.md)                                        | Oct. 2021  |                  |
+| [UC2 XX](../use_cases/UC2_XX.md)                                        | Oct. 2021  |                  |
+| [UC3 XX](../use_cases/UC3_XX.md)                                        | Oct. 2021  |                  |
+| [Test Plan](https://github.com/se-pixs/docs/wiki/Test-Plan)             | Apr. 2021  |                  |
+| [SRS](https://github.com/se-pixs/docs/wiki/Software-Requirements-Specification)| Oct. 2021  |                  |
+| [SAD](https://github.com/se-pixs/docs/wiki/Software-Architecture-Document)| Oct. 2021  |                  |
 
 
 ## 2. Evaluation Mission and Test Motivation
@@ -130,6 +122,9 @@ This section should only be about three to five paragraphs in length.]
 [Provide an overview of the mission and motivation for the testing that will be conducted in this iteration.]
 
 ### 2.1 Background
+
+Testing as a process is especially important for larger projects. 
+tbd 
 
 [Provide a brief description of the background surrounding why the test effort defined by this Test Plan will be undertaken. Include information such as the key problem being solved, the major benefits of the solution, the planned architecture of the solution, and a brief history of the project. Where this information is defined in other documents, you can include references to those other more detailed documents if appropriate. This section should only be about three to five paragraphs in length.]
 
