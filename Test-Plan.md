@@ -160,19 +160,16 @@ The tests themselves will not be tested and will not account into code coverage.
 
 ### 4.2 Outline of Other Candidates for Potential Inclusion
 
-[Separately outline test areas you suspect might be useful to investigate and evaluate, but that have not been sufficiently researched to know if they are important to pursue.]
+There is nothing to add.
 
 ### 4.3 Outline of Test Exclusions
 
-[Provide a high level outline of the potential tests that might have been conducted, but that have been explicitly excluded from this plan. If a type of test will not be implemented and executed, indicate this in a sentence stating the test will not be implemented or executed, and stating the justification, such as:
+Tests which are not taken into account:
 
-- "These tests do not help achieve the evaluation mission."
-
-- "There are insufficient resources to conduct these tests."
-
-- "These tests are unnecessary due to the testing conducted by xxxx."
-
-As a heuristic, if you think it would be reasonable for one of your audience members to expect a certain aspect of testing to be included that you will not or cannot address, you should note its exclusion. If the team agrees the exclusion is obvious, you probably don't need to list it.]
+- Performance tests
+- Security tests
+- Stress tests
+- End-To-End tests
 
 ## 5. Test Approach
 
@@ -365,15 +362,15 @@ Note: Transactions in the following table refer to "logical business transaction
 
 #### 6.1.1 Test Plan Entry Criteria
 
-n/a
+The test suite will start running during deployment. To be more precise: if new changes are committed to a certain branch, the tests will start. 
 
 #### 6.1.2 Test Plan Exit Criteria
 
-n/a
+The tests finish when every test within the test suite has passed.
 
 #### 6.1.3 Suspension and Resumption Criteria
 
-n/a
+Tests are only allowed to be suspended if a feature (or the test) are currently under development. However, if the development of a feature is finished, then tests should be able to run. 
 
 ### 6.2 Test Cycles
 
@@ -387,14 +384,13 @@ n/a
 
 ##### 6.2.3 Test Cycle Abnormal Termination
 
-n/a
-
+After too many attempts of re-running a test, the test suite as such is terminated.
 
 ## 7. Deliverables
 
 ## 7.1 Test Evaluation Summaries
 
-n/a
+Summaries are created after each run of the test suite. As this is done during deployment, the summaries can be inspected afterwards. 
 
 ## 7.2 Reporting on Test Coverage
 
@@ -406,7 +402,7 @@ n/a
 
 ## 7.4 Incident Logs and Change Requests
 
-[Provide a brief outline of both the method and tools used to record, track, and manage test incidents, associated change requests, and their status.]
+Incidents and changes requests are logged and planned during the iterative process using SCRUM and a Kanban board. This ensures the ability of aligning fixes for these issues more efficiently. 
 
 ## 7.5 Smoke Test Suite and Supporting Test Scripts
 
@@ -534,7 +530,7 @@ This section outlines how to approach staffing and training the test roles for t
 
 ## 11. Iteration Milestones
 
-We want to keep over [XX]% code coverage.
+We want to keep over 15% code coverage.
 
 ## 12. Risks, Dependencies, Assumptions, and Constraints
 
