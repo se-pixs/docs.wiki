@@ -394,7 +394,7 @@ Summaries are created after each run of the test suite. As this is done during d
 
 ## 7.2 Reporting on Test Coverage
 
-[Provide a brief outline of both the form and content of the reports used to measure the extent of testing, and indicate how frequently they will be produced. Give an dication as to the method and tools used to record, measure, and report on the extent of testing.]
+The test coverage can be inspected in the corresponding test summary. As such a test summary is generated each time the project is deployed, the test coverage can be inspected as well. The deployment and testing pipeline is expected to run at least once per week. It is very probable that this will happen even more often. 
 
 ## 7.3 Perceived Quality Reports
 
@@ -415,7 +415,7 @@ n/a
 n/a
 
 ### 7.6.2     Additional Automated Functional Test Scripts
-[These will be either a collection of the source code files for automated test scripts, or the repository of both source code and compiled executables for test scripts maintained by the test automation product.]
+n/a
 
 ### 7.6.3     Test Guidelines
 n/a
@@ -427,24 +427,17 @@ n/a
 
 ## 8. Testing Workflow
 
-[Provide an outline of the workflow to be followed by the test team in the development and execution of this Test Plan.
-The specific testing workflow that you will use should be documented separately in the project's Development Case. It should explain how the project has customized the base RUP test workflow (typically on a phase-by-phase basis). In most cases, we recommend you place a reference in this section of the Test Plan to the relevant section of the Development Case. It might be both useful and sufficient to simply include a diagram or image depicting your test workflow.
-More specific details of the individual testing tasks are defined in a number of different ways, depending on project culture; for example:
-* defined as a list of tasks in this section of the Test Plan, or in an accompanying appendix
-* defined in a central project schedule (often in a scheduling tool such as Microsoft Project)
-* documented in individual, "dynamic" to-do lists for each team member, which are usually too detailed to be placed in the Test Plan
-* documented on a centrally located whiteboard and updated dynamically
-* not formally documented at all
-Based on your project culture, you should either list your specific testing tasks here or provide some descriptive text explaining the process your team uses to handle detailed task planning and provide a reference to where the details are stored, if appropriate.
-For Master Test Plans, we recommend avoiding detailed task planning, which is often an unproductive effort if done as a front-loaded activity at the beginning of the project. A Master Test Plan might usefully describe the phases and the number of iterations, and give an indication of what types of testing are generally planned for each Phase or Iteration.
-Note: Where process and detailed planning information is recorded centrally and separately from this Test Plan, you will have to manage the issues that will arise from having duplicate copies of the same information. To avoid team members referencing out-of-date information, we suggest that in this situation you place the minimum amount of process and planning information within the Test Plan to make ongoing maintenance easier and simply reference the "Master" source material.]
+This project's testing workflow comprises three steps:
+1. manual unit testing
+2. manual integration testing
+3. automated unit testing
+
+Step 1 and 2 are performed by the developer. The developer ensures the stability of the system by manually testing certain points and components of new features. However, as this is not as reliable as one might expect, further automated tests are provided and executed. This is done by step 3. Automated unit tests ensure our ability of checking the code coverage and further metrics. 
 
 ## 9. Environmental Needs
 
-[This section presents the non-human resources required for the Test Plan.]
-
 ### 9.1 Base System Hardware
-
+tbd 
 [The specific elements of the test system may not be fully understood in early iterations, so expect this section to be completed over time. We recommend that the system simulates the production environment, scaling down the concurrent access and database size, if and where appropriate.]
 
 The following table sets forth the system resources for the test effort presented in this Test Plan.
@@ -465,7 +458,7 @@ The following table sets forth the system resources for the test effort presente
 ### 9.2 Base Software Elements in the Test Environment
 
 The following base software elements are required in the test environment for this Test Plan.
-
+tbd
 [These are examples!]
 
 | Software Element Name |  Type and Other Notes                        |
@@ -481,7 +474,7 @@ The following base software elements are required in the test environment for th
 ### 9.3 Productivity and Support Tools
 
 The following tools will be employed to support the test process for this Test Plan.
-
+tbd
 | Tool Category or Type             | Tool Brand Name | Vendor or In-house | Version |
 |-----------------------------------|-----------------|--------------------|---------|
 | Test Management                   |                 |                    |         |
@@ -495,7 +488,7 @@ The following tools will be employed to support the test process for this Test P
 ### 9.4 Test Environment Configurations
 
 The following Test Environment Configurations need to be provided and supported for this project.
-
+tbd
 | Configuration Name                | Description | Implemented in Physical Configuration |
 |-----------------------------------|-------------|---------------------------------------|
 | Average user configuration        |             |                                       |
