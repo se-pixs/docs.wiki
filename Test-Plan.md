@@ -121,52 +121,24 @@ This document is intended for developers and product engineers. As unit tests ma
 
 ### 2.1 Background
 
-Testing as a process is especially important for larger projects. With time, the codebase becomes more and more complex and the probability of bugs and issues increases. At this point, unit testing takes in a special role as it tests the minimal objects/units of a project. This is of importance for a system to ensure the stability of single components. This projects works with a rather dynamic architecture - therefore, testing the system holistically would not bring many benefits. For this it is more logical to use unit tests ...
-tbd 
-
-[Provide a brief description of the background surrounding why the test effort defined by this Test Plan will be undertaken. Include information such as the key problem being solved, the major benefits of the solution, the planned architecture of the solution, and a brief history of the project. Where this information is defined in other documents, you can include references to those other more detailed documents if appropriate. This section should only be about three to five paragraphs in length.]
-
-Testing serves to ensure that the written code does what it is intended to do. It also prevents future code changes to break existing functionality unnoticed. In the context of integration it can also prevent broken software states to be merged into secured VC branches
+Testing as a process is especially important for larger projects. With time, the codebase becomes more and more complex and the probability of bugs and issues increases. At this point, unit testing takes in a special role as it tests the minimal objects/units of a project. This is of importance for a system to ensure the stability of single components. This projects works with a rather dynamic architecture - therefore, testing the system holistically would not bring many benefits. For this it is more logical to use unit tests.
 
 ### 2.2 Evaluation Mission
 
-[Provide a brief statement that defines the mission for the evaluation effort in the current iteration. This statement might incorporate one or more concerns including:
+The main mission of these tests in to check the stability of the system in general. This also includes finding minor and major bugs in certain components. Furthermore, by testing the software further requirements respectively specifications are met. 
 
-- find as many bugs as possible
-
-- find important problems
-
-- assess perceived quality risks
-
-- advise about perceived project risks
-
-- certify to a standard
-
-- verify a specification (requirements, design or claims)
-
-- advise about product quality
-
-- satisfy stakeholders
-
-- advise about testing
-
-- fulfill process mandates
-
-- and so forth
-
-Each mission provides a different context to the test effort and alters the way in which testing should be approached.]
 ### 2.3 Test Motivators
 
-[Provide an outline of the key elements that will motivate the testing effort in this iteration. Testing will be motivated by many things¾quality risks, technical risks, project risks, use cases, functional requirements, nonfunctional requirements, design elements, suspected failures or faults, change requests, and so forth.]
+The motivation for testing this software comprises the idea of ensuring stability as well as diminishing bugs in the future. As testing enables developer to automatically check if the software still runs correctly, this process can be automated for improved efficiency.
+
 ## 3. Target Test Items
 
-The listing below identifies those test items software, hardware, and supporting product elements ¾that have been identified as targets for testing. This list represents what items will be tested.
+The listing below identifies those test items software, hardware, and supporting product elements that have been identified as targets for testing. This list represents what items will be tested.
 
-[Provide a high level list of the major target test items. This list should include both items produced directly by the project development team and items that those products rely on. For example, basic processor hardware, peripheral devices, operating systems, third-party products or components, and so forth. Consider grouping the list by category and assigning relative importance to each motivator.]
+- Frontend: User interface built with ReactJS
+- Backend with Django
 
 ## 4. Outline of Planned Tests
-
-[This section presents the recommended resources for the  Project Name  project, their main responsibilities, and their knowledge or skill set.]
 
 ### 4.1 Outline of Test Inclusions
 
@@ -174,20 +146,17 @@ The listing below identifies those test items software, hardware, and supporting
 
 [Example below:]
 
-*Frontend: Android Client*:
+*Frontend: ReactJS*:
 
 - UI testing of views/fragments
 - Unit testing
 
-*Backend: Spring Boot Application*:
+*Backend: Django*:
 
 - Unit testing
-- Integration testing
 - Api testing
 
-![Testing overview](./testing_overview.png)  
-
-The tests themself will not be tested and will not account into code coverage.
+The tests themselves will not be tested and will not account into code coverage.
 
 ### 4.2 Outline of Other Candidates for Potential Inclusion
 
