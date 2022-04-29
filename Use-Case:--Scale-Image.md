@@ -16,7 +16,7 @@ The image is scaled to a resolution that is provided by the user. If the resolut
 
 
 ### 2.1.1 Activity Diagram
-![Organization Application Activity Diagram](https://github.com/se-pixs/docs/blob/main/ucd/diagrams/ucd-activity_diagram_scale_image.drawio.png)
+![Organization Application Activity Diagram](https://github.com/se-pixs/docs/blob/main/ucd/diagrams/ucd-activity_diagram_scale_image.drawio.svg)
 
 ### 2.1.2 Mock-up
 ![Create Operation Form Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/wireframe/1Start.png)
