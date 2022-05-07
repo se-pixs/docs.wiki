@@ -20,8 +20,15 @@ $ tar xzf ./actions-runner-linux-x64-2.291.1.tar.gz
 ## Runner Configuration
 Create the runner and start the configuration experience
 ```shell
-$ ./config.sh --labels ubuntu-latest,linux,x64,self-hosted --url https://github.com/se-pixs --token <token>
-$ ./run.sh
+./config.sh --labels ubuntu-latest,linux,x64,self-hosted --url https://github.com/se-pixs --token <token>
+screen -S runner
+./run.sh
+```
+Deattach screen session by pressing Ctrl + A + D.
+
+Attach screen terminal 
+```shell
+screen -r runner
 ```
 
 ## yml File
