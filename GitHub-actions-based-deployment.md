@@ -1,4 +1,4 @@
-# GitHub Runner setup for Organization Pixs
+# GitHub Runner setup for organization Pixs
 ## Download & Preparation
 ### Create seperate user
 ```shell
@@ -8,7 +8,7 @@ newgrp docker
 chmod -R o+w pixs/
 cd /pixs
 ```
-### download runner files
+### Download runner files
 
 ```shell
 $ mkdir actions-runner && cd actions-runner# Download the latest runner package
