@@ -11,9 +11,11 @@ $ tar xzf ./actions-runner-linux-x64-2.291.1.tar.gz
 ```
 
 ## Configure
+```shell
 # Create the runner and start the configuration experience
 $ ./config.sh --url https://github.com/se-pixs --token <token># Last step, run it!
 $ ./run.sh
+```
 
 
 ## yml File
