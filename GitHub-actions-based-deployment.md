@@ -18,7 +18,7 @@ $ tar xzf ./actions-runner-linux-x64-2.291.1.tar.gz
 ```
 
 ## Runner Configuration
-# Create the runner and start the configuration experience
+Create the runner and start the configuration experience
 ```shell
 $ ./config.sh --labels ubuntu-latest,linux,x64,self-hosted --url https://github.com/se-pixs --token <token>#
 $ ./run.sh
