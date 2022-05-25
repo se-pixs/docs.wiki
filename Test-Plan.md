@@ -65,6 +65,7 @@
 - [11. Iteration Milestones](#11-iteration-milestones)
 - [12. Risks, Dependencies, Assumptions, and Constraints](#12-risks--dependencies--assumptions--and-constraints)
 - [13. Management Process and Procedures](#13-management-process-and-procedures)
+- [14. Metrics](#13-metrics)
 
 ## 1. Introduction
 
@@ -536,3 +537,27 @@ We want to keep over 15% code coverage.
 ## 13. Management Process and Procedures
 
 n/a
+
+## 14. Metrics
+
+We’ve been working on refactoring our code with special focus on improving certains metrics. This involves two metrics:
+
+**Security**: 
+Issues in this domain mark potential weaknesses for third parties. In this, we’ll make use of Security Hotspots and try to minimize them.
+**Complexity** (with focus on Cognitive Complexity): 
+Describes how simple or complicated the control flow of the application is. Cognitive Complexity as such is a measure of how difficult the application is to understand.
+
+The development of both metrics can be seen using the following links:
+- [Security Hotspots](https://sonarcloud.io/project/activity?id=se-pixs_frontend&graph=custom&custom_metrics=security_hotspots)
+- [Cognitive Complexity](https://sonarcloud.io/project/activity?id=se-pixs_frontend&graph=custom&custom_metrics=cognitive_complexity)
+
+We decided to focus on these two kinds of metrics, as they are the main points for which our application needs improvement. Therefore, the code has been refactored in order to decrease these metrics. The initial state of the code before refactoring (the “before-code”) can be found [here](https://github.com/se-pixs/frontend/commit/cefdf62ff49416680bcd65d41a2271f7ad3ad2f7) and the “after-code” is depicted [here](https://github.com/se-pixs/frontend/commit/69b373714958952f6eaee989713c2f70fb1e3973). In general, changes in our application affected multiple files which is why we won’t show screenshots of these lines of code due to the code’s complexity. A comparison of these metrics can be seen in the following: 
+
+| Metric | before | after |
+|--------|--------|-------|
+| Security Hotspots | 2 | 0 |
+| Cognitive Complexity | 234 | 182 |
+
+As depicted, we were able to diminish several security risks within our app as well as reduce the complexity of the code as such. Nevertheless, the PiXS team is aware of the fact that the cognitive complexity can still be reduced. 
+
+
