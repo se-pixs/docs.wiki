@@ -542,9 +542,9 @@ n/a
 
 We’ve been working on refactoring our code with special focus on improving certains metrics. This involves two metrics:
 
-**Security**: 
+- **Security**: 
 Issues in this domain mark potential weaknesses for third parties. In this, we’ll make use of Security Hotspots and try to minimize them.
-**Complexity** (with focus on Cognitive Complexity): 
+- **Complexity** (with focus on Cognitive Complexity): 
 Describes how simple or complicated the control flow of the application is. Cognitive Complexity as such is a measure of how difficult the application is to understand.
 
 The development of both metrics can be seen using the following links:
