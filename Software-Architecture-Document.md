@@ -14,7 +14,7 @@
   - [5. Logical View](#5-logical-view)
     - [5.1 Overview](#51-overview)
     - [5.2 Architecturally Significant Design Packages](#52-architecturally-significant-design-packages)
-    - [5.2.1 Command Design Pattern](#521-command-design-pattern)
+        - [5.2.1 Command Design Pattern](#521-command-design-pattern)
   - [6. Process View](#6-process-view)
   - [7. Deployment View](#7-deployment-view)
   - [8. Implementation View](#8-implementation-view)
