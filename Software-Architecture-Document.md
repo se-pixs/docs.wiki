@@ -14,6 +14,7 @@
   - [5. Logical View](#5-logical-view)
     - [5.1 Overview](#51-overview)
     - [5.2 Architecturally Significant Design Packages](#52-architecturally-significant-design-packages)
+    - [5.2.1 Command Design Pattern](#521-command-design-pattern)
   - [6. Process View](#6-process-view)
   - [7. Deployment View](#7-deployment-view)
   - [8. Implementation View](#8-implementation-view)
@@ -128,6 +129,19 @@ Here you can find the class diagrams for the backend and frontend:
 ![backend](https://github.com/se-pixs/docs/blob/main/class-diagrams/class-diagram-Backend.drawio.svg)
 
 ![frontend](https://github.com/se-pixs/docs/blob/main/class-diagrams/class-diagram-frontend.drawio.svg)
+
+#### 5.2.1 Command Design Pattern
+tbd.
+For refactoring purposes, the Command Design pattern has been implemented in the backend of the codebase. The Command design pattern is all about modularization. The intent of this design pattern is to encapsulate requests and, thereby, parametrize the behavior between frontend and backend. To be precise: it’ll be separating the method invoker (client) from the executor (server). In the end, this is achieved by using abstract classes and a kind of polymorphy. This way, the actions in the backend can be modularized. 
+
+On the surface, this change can be witnessed by looking at the request: 
+- old request: https://domain.com/execute/instagramPanoSplit
+- new request: https://domain.com/execute
+
+In the end, this patterns helps to get a more clear overview over the codebase and to be able to extend it in an easier way. 
+The following picture depicts the architectural view of this design pattern. 
+
+![backend](https://github.com/se-pixs/docs/blob/main/class-diagrams/class-diagram-Backend.drawio.svg)
 
 ## 6. Process View
 
