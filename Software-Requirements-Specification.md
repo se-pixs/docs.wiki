@@ -144,13 +144,13 @@ This section explains the different use cases of our application.
 We plan to implement:
 
 - 3.1.1 [Image resizing](https://github.com/se-pixs/docs/wiki/Use-Case:-Resize-Image)
-- 3.1.2 [Image file size reduction / compression](https://github.com/se-pixs/docs/wiki/Use-Case:-Compress-Image) 
+- 3.1.2 [Compress image](https://github.com/se-pixs/docs/wiki/Use-Case:-Compress-Image) 
 - 3.2.3 [Split landscape photo into 1080 x 1080 Instagram resolution](https://github.com/se-pixs/docs/wiki/Use-Case:-Split-panorama-image-for-Instagram)
 - 3.1.4 [Image filetype conversion between png/jpeg](https://github.com/se-pixs/docs/wiki/Use-Case:-Convert-to-from-jpeg)
 - 3.1.5 [Converting Images to low poly](https://github.com/se-pixs/docs/wiki/Use-Case:-Convert-to-low-polygon-art)
 - 3.1.6 [Converting images to pixelart](https://github.com/se-pixs/docs/wiki/Use-Case:-Convert-to-pixel-art)
-- 3.1.7 Memetext insertion
-- 3.1.8 Image up & down scaling
+- 3.1.7 [Reverse action](https://github.com/se-pixs/docs/wiki/Use-Case:-Reverse)
+- 3.1.8 [Image up & down scaling](https://github.com/se-pixs/docs/wiki/Use-Case:--Scale-Image)
 - 3.1.9 [Upload image file](https://github.com/se-pixs/docs/wiki/Use-Case:-Upload-image)
 - 3.1.10 [Download image file(s)](https://github.com/se-pixs/docs/wiki/Use-Case:-Download-image)
 
@@ -164,7 +164,7 @@ With this feature, a user can change the resolution of a given image. Two input 
 
 To fit with the file size confinements on various occasions when it comes to uploading images to an internet plattform, we offer this feature by making use of lossy or lossless file compression. It's the users choice which form of compression will be applied.
 
-#### 3.2.3 Split landscape photo into 1080 x 1080 Instagram resolution
+#### 3.1.3 Split landscape photo into 1080 x 1080 Instagram resolution
 
 On Instagram, you can post multiple images at once. Users can then swipe through the different images. For pictures with a multiple of 1080px in width, it is possible to split up the image in in smaller images with the resolution of 1080x1080 px. When these Images are uploaded in one post a panorama effect is achived.
 
