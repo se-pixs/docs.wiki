@@ -186,9 +186,9 @@ This feature converts an image to low poly art. The user can enter the effect in
 
 Similar to point 3.1.5, the user enters the effect intensity. The backend processes the input and the user is presented a live preview. After the user decided for a certain setting, he/she/it confirms by clicking a button. The processed image is offered as a download.
 
-#### 3.1.7 Memetext insertion
+#### 3.1.7 Reverse action
 
-It is very common to add text in the font "Impact" and, therefore, create a meme. With this feature, the user can create a textbox in a given picture. The entered text will be displayed in the font Impact. The position of the textbox in the picture can be set by the user. Finally, the user confirms by clicking a button and the processed image is offered as a download.
+Sometimes, it is necessary to reverse or undo certain actions which were done previously. We want to offer a possibility to reverse manipulation actions if a mistake happens. The reverse action, therefore, describes a simple way of undoing previous actions.
 
 #### 3.1.8 Image up & down scaling
 
