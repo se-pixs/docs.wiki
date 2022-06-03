@@ -31,7 +31,7 @@ One functionality of our software is to convert images to a pixel art version of
 
 ### 2.1.3 Narrative
 
-[Link to `.feature` file](NONE)
+n/a
 
 ## 2.2 Alternative Flows
 
