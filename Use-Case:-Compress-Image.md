@@ -1,10 +1,10 @@
 # 1 Compress Image
-Compress an Image to reduce filesize.
+Compress an Image to reduce file size.
 
 
 ## 1.1 Brief Description
-Compressing an image by converting it into a format that implements lossless compression and therefore keep the original quality.
-Or the user provides a value that represents the output filesize in percent by adjusting a slider. A lossy compression/conversion outputs a JPEG file.
+Compressing an image by converting it into a format that implements lossless compression and, therefore, keep the original quality.
+Or the user provides a value that represents the output file size in percent by adjusting a slider. A lossy compression/conversion outputs a JPEG file.
 
 
 # 2 Flow of Events
@@ -40,8 +40,7 @@ So far we are not aware of special prerequisites concerning this feature.
 The user has uploaded an image in a valid format (JPEG/PNG).
 
 # 5 Postconditions
-- If the execution was successful
--- After the user has downloaded the image or the elapsed time after a successful execution reaches a given threshold, the input and the output image is deleted from the server
+*If the execution was successful*: After the user has downloaded the image or the elapsed time after a successful execution reaches a given threshold, the input and the output image is deleted from the server
 
 # 6 Extension Points
 
