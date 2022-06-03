@@ -2,7 +2,7 @@
 Reduce or increase the resolution of an image.
 
 ## 1.1 Brief Description
-The image is scaled to a resolution that is provided by the user. If the resolution entered by the user is higher than the resolution of the uploaded image an upscale will be performed. If the resolution the user provides is higher lower then the resolution of the uploaded image a downscale will be performed.
+The image is scaled to a resolution that is provided by the user. If the resolution entered by the user is higher than the resolution of the uploaded image an upscaling action will be performed. If the resolution provided by the user is lower than the resolution of the uploaded image a downscale action will be performed.
 
 
 # 2 Flow of Events
@@ -29,7 +29,7 @@ The image is scaled to a resolution that is provided by the user. If the resolut
 ### 2.1.3 Narrative
 
 ## 2.2 Alternative Flows
-If the execution fails the user is presented with an infotext that tells why it could not be performed successfully.
+If the execution fails the user is presented with an info text that tells why it could not be performed successfully.
 
 # 3 Special Requirements
 So far we are not aware of special prerequisites concerning this feature. 
@@ -38,8 +38,8 @@ So far we are not aware of special prerequisites concerning this feature.
 The user has uploaded an image in a valid format (JPEG/PNG).
 
 # 5 Postconditions
-- If the execution was successful
--- After the user has downloaded the image or the elapsed time after a successful execution reaches a given threshold, the input and the output image is deleted from the server
+*If the execution was successful*:
+After the user has downloaded the image or the elapsed time after a successful execution reaches a given threshold, the input and the output image is deleted from the server
 
 # 6 Extension Points
 
