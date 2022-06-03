@@ -32,7 +32,7 @@ One functionality of our software is to reverse other previous executed actions.
 
 ### 2.1.3 Narrative
 
-[Link to `.feature` file](NONE)
+n/a
 
 ## 2.2 Alternative Flows
 
