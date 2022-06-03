@@ -27,6 +27,7 @@ The image is scaled to a resolution that is provided by the user. If the resolut
 
 
 ### 2.1.3 Narrative
+n/a
 
 ## 2.2 Alternative Flows
 If the execution fails the user is presented with an info text that tells why it could not be performed successfully.
