@@ -34,7 +34,7 @@ TODO ![Loading Action Wireframe](https://github.com/se-pixs/docs/blob/main/ucd/w
 
 ### 2.1.3 Narrative
 
-[Link to `.feature` file](NONE)
+n/a
 
 ## 2.2 Alternative Flows
 
