@@ -348,9 +348,10 @@ We want to keep over 15% code coverage.
 
 | Risk                                    | Mitigation Strategy                                           | Contingency (Risk is realized)                                                                              |
 |-----------------------------------------|---------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|
-| Prerequisite Entry Criteria is not met. |  Tester  will define the prerequisites that must be met before Load Testing can start.  Customer  will endeavor to meet prerequisites indicated by  Tester .          | meet outstanding prerequisites consider Load Test Failure                                                   |
-| Test data proves to be inadequate.      |  Customer  will ensure a full set of suitable and protected test data is available. br/  Tester  will indicate what is required and will verify suitability of test data. | redefine test data review Test Plan and modify Components (that is, scripts) consider Load Test Failure |
-| Database requires a refresh.            |  System Administrator  will endeavor to ensure that the Database is regularly refreshed as required by the  Tester .                                                      | restore data and restart clear Database                                                                     |
+| Code is not testable | Refactor code e.g. using a design pattern. For frontend: maybe split into separate components | Push refactored code |
+| Tests can't be executed by CI/CD Pipeline | Reset self hosted runner | Fix configs of runner |
+
+Further minor risks will be managed by the test implementer and test manager.
 
 ## 13. Management Process and Procedures
 
