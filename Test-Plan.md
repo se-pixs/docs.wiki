@@ -21,18 +21,9 @@
 - [5. Test Approach](#5-test-approach)
   * [5.1 Initial Test-Idea Catalogs and Other Reference Sources](#51-initial-test-idea-catalogs-and-other-reference-sources)
   * [5.2 Testing Techniques and Types](#52-testing-techniques-and-types)
-    + [5.2.1 Data and Database Integrity Testing](#521-data-and-database-integrity-testing)
+    + [5.2.1 Unit testing](#521-unit-testing)
     + [5.2.2 Functional Testing](#522-functional-testing)
-    + [5.2.3 Business Cycle Testing](#523-business-cycle-testing)
-    + [5.2.4 User Interface Testing](#524-user-interface-testing)
-    + [5.2.5 Performance Profiling](#525-performance-profiling)
-    + [5.2.6 Load Testing](#526-load-testing)
-    + [5.2.7 Stress Testing](#527-stress-testing)
-    + [5.2.8 Volume Testing](#528-volume-testing)
-    + [5.2.9 Security and Access Control Testing](#529-security-and-access-control-testing)
-    + [5.2.10 Failover and Recovery Testing](#5210-failover-and-recovery-testing)
-    + [5.2.11 Configuration Testing](#5211-configuration-testing)
-    + [5.2.12 Installation Testing](#5212-installation-testing)
+    + [5.2.3 API Testing](#523-api-testing)
 - [6. Entry and Exit Criteria](#6-entry-and-exit-criteria)
   * [6.1 Test Plan](#61-test-plan)
     + [6.1.1 Test Plan Entry Criteria](#611-test-plan-entry-criteria)
@@ -302,53 +293,26 @@ Step 1 and 2 are performed by the developer. The developer ensures the stability
 ## 9. Environmental Needs
 
 ### 9.1 Base System Hardware
-tbd 
-[The specific elements of the test system may not be fully understood in early iterations, so expect this section to be completed over time. We recommend that the system simulates the production environment, scaling down the concurrent access and database size, if and where appropriate.]
 
-The following table sets forth the system resources for the test effort presented in this Test Plan.
-
-| Resource                                                                | Quantity | Name and Type |
-|-------------------------------------------------------------------------|----------|---------------|
-| Database Server                                                         |          |               |
-| - Network or Subnet                                                     |          | TBD           |
-| - Server Name                                                           |          | TBD           |
-| - Database Name                                                         |          | TBD           |
-| Client Test PCs                                                         |          |               |
-| - Include special configuration requirements                            |          | TBD           |
-| Test Repository                                                         |          |               |
-| - Network or Subnet                                                     |          | TBD           |
-| - Server Name                                                           |          | TBD           |
-| Test Development PCs                                                    |          | TBD           |
+For testing the build status no specific hardware is required.
 
 ### 9.2 Base Software Elements in the Test Environment
 
 The following base software elements are required in the test environment for this Test Plan.
 tbd
-[These are examples!]
 
 | Software Element Name |  Type and Other Notes                        |
 |-----------------------|----------------------------------------------|
-| Android Studio        | Test Runner / IDE                            |
-| IntelliJ              | Test Runner / IDE                            |
-| JUnit 4               | Unit testing library                         |
-| Espresso              | UI testing library                           |
+| NodeJs       | Test Runner / IDE                            |
+| VS Code              | IDE                            |
+| Postman              | Test Runner / IDE                            |
+| Jest               | Unit testing library                         |
+| React Testing Library              | UI testing library                           |
 | Cucumber              | human readable test definitions              |
-
-[These are examples!]
 
 ### 9.3 Productivity and Support Tools
 
-The following tools will be employed to support the test process for this Test Plan.
-tbd
-| Tool Category or Type             | Tool Brand Name | Vendor or In-house | Version |
-|-----------------------------------|-----------------|--------------------|---------|
-| Test Management                   |                 |                    |         |
-| Defect Tracking                   |                 |                    |         |
-| ASQ Tool for functional testing   |                 |                    |         |
-| ASQ Tool for performance testing  |                 |                    |         |
-| Test Coverate Monitor or Profiler |                 |                    |         |
-| Project Management                |                 |                    |         |
-| DBMS tools                        |                 |                    |         |
+n/a
 
 ### 9.4 Test Environment Configurations
 
@@ -356,11 +320,7 @@ The following Test Environment Configurations need to be provided and supported 
 tbd
 | Configuration Name                | Description | Implemented in Physical Configuration |
 |-----------------------------------|-------------|---------------------------------------|
-| Average user configuration        |             |                                       |
-| Minimal configuration supported   |             |                                       |
-| Visually and mobility challenged  |             |                                       |
-| International Double Byte OS      |             |                                       |
-| Network installation (not client) |             |                                       |
+| GitHub Actions (not local)        | Automated Continuous Deployment provided by GitHub    | n/a |
 
 ## 10. Responsibilities, Staffing, and Training Needs
 
@@ -371,20 +331,14 @@ This table shows the staffing assumptions for the test effort.
 | Human Resources                          |                                                                         |                                                                                                                                                                                                                                                                                   |
 |------------------------------------------|-------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Role                                     | Minimum Resources Recommended (number of full-time roles allocated)     | Specific Responsbilities or Comments                                                                                                                                                                                                                                              |
-| Test Manager                             |                                                                         | Provides management oversight. Responsibilities include: planning and logistics agree mission identify motivators acquire appropriate resources present management reporting advocate the interests of test evaluate effectiveness of test effort                                 |
-| Test Analyst                             |                                                                         | Identifies and defines the specific tests to be conducted. Responsibilities include: identify test ideas define test details determine test results document change requests evaluate product quality                                                                             |
-| Test Designer                            |                                                                         | Defines the technical approach to the implementation of the test effort. Responsibilities include: define test approace define test automation architecture verify test techniques define testability elements structure test implementation                                      |
-| Tester                                   |                                                                         | Implements and executes the tests. Responsibilities include: implement tests and test suites execute test suites log results analyze and recover from test failures document incidents                                                                                            |
-| Test System Administrator                |                                                                         | Ensurs test environment and assets are managed and maintained. Responsibilities include: administer test management system install and support access to, and recovery of, test environment configurations and test labs                                                          |
-| Database Administrator, Database Manager |                                                                         | Ensures test data (database) environment and assets are managed andmaintained. Responsibilities include: support the administration of test data and test beds (database)                                                                                                         |
-| Designer                                 |                                                                         | Identifies and defines the operations, attributes, and associations of the test classes. Responsibilities include: defines the test classes required to support testability requirements as defined by the test team                                                              |
-| Implementer                              |                                                                         | Implements and unit tests the test classes and test packages. Responsibilities include: creates the test components required to support testability requirements as defined by the designer                                                                                       |
+| Test Manager                             | 2       | Manages testing process in general. Designs and plans test cases. Two are needed, one for the frontend team and one for the backend team  |
+| Test Analyst                             | 2       | Checks tests on failure, analyses general test cases and others. This is supervised by Deployment manager and Test manager. |
+| Tester                                   | 1       | Run test when CI/CD is running. This is supervised by Deployment manager.   |
+| Implementer                              | 3       | Implements various tests and executes them |
 
 ### 10.2 Staffing and Training Needs
 
-This section outlines how to approach staffing and training the test roles for the project.
-
-[The way to approach staffing and training will vary from project to project. If this section is part of a Master Test Plan, you should indicate at what points in the project lifecycle different skills and numbers of staff are needed. If this is an Iteration Test Plan, you should focus mainly on where and what training might occur during the Iteration. Give thought to your training needs, and plan to schedule this based on a Just-In-Time (JIT) approach—there is often a temptation to attend training too far in advance of its usage when the test team has apparent slack. Doing this introduces the risk of the training being forgotten by the time it's needed. Look for opportunities to combine the purchase of productivity tools with training on those tools, and arrange with the vendor to delay delivery of the training until just before you need it. If you have enough headcount, consider having training delivered in a customized manner for you, possibly at your own site. The test team often requires the support and skills of other team members not directly part of the test team. Make sure you arrange in your plan for appropriate availability of System Administrators, Database Administrators, and Developers who are required to enable the test effort.]
+n/a
 
 ## 11. Iteration Milestones
 
