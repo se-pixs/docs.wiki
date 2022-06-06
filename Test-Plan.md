@@ -141,10 +141,6 @@ The listing below identifies those test items software, hardware, and supporting
 
 ### 4.1 Outline of Test Inclusions
 
-[This section provides a high-level outline of the testing that will be performed. The outline in this section represents a high level overview of both the tests that will be performed and those that will not.]
-
-[Example below:]
-
 *Frontend: ReactJS*:
 
 - UI testing of views/fragments
