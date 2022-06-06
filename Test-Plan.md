@@ -108,14 +108,21 @@ This document is intended for developers and product engineers. As unit tests ma
 
 | Title                                                                   | Date       | Publishing organization   |
 | ------------------------------------------------------------------------|:----------:| ------------------------- |
-| [Blog](https://seproject9463912.wordpress.com)                          | Oct. 2021  |                  |
-| [GitHub Organisation](https://github.com/se-pixs)                       | Oct. 2021  |                  |
-| [UC1 XX](../use_cases/UC1_XX.md)                                        | Oct. 2021  |                  |
-| [UC2 XX](../use_cases/UC2_XX.md)                                        | Oct. 2021  |                  |
-| [UC3 XX](../use_cases/UC3_XX.md)                                        | Oct. 2021  |                  |
-| [Test Plan](https://github.com/se-pixs/docs/wiki/Test-Plan)             | Apr. 2021  |                  |
-| [SRS](https://github.com/se-pixs/docs/wiki/Software-Requirements-Specification)| Oct. 2021  |                  |
-| [SAD](https://github.com/se-pixs/docs/wiki/Software-Architecture-Document)| Oct. 2021  |                  |
+| [Blog](https://seproject9463912.wordpress.com)                          | Oct. 2021  | PiXS                 |
+| [GitHub Organisation](https://github.com/se-pixs)                       | Oct. 2021  | PiXS                 |
+| [UC1 Upload image](https://github.com/se-pixs/docs/wiki/Use-Case:-Upload-image) | Oct. 2021  | PiXS                 |
+| [UC2 Download image](https://github.com/se-pixs/docs/wiki/Use-Case:-Download-image) | Oct. 2021  | PiXS                 |
+| [UC3 IG split](https://github.com/se-pixs/docs/wiki/Use-Case:-Split-panorama-image-for-Instagram) | Oct. 2021  | PiXS                 |
+| [UC4 Covert to format](https://github.com/se-pixs/docs/wiki/Use-Case:-Convert-to-from-jpeg) | Oct. 2021  | PiXS                 |
+| [UC5 Low poly](https://github.com/se-pixs/docs/wiki/Use-Case:-Convert-to-low-polygon-art) | Oct. 2021  | PiXS                 |
+| [UC6 Scale Image](https://github.com/se-pixs/docs/wiki/Use-Case:--Scale-Image)   | May 2022  | PiXS                 |
+| [UC7 Compress Image](https://github.com/se-pixs/docs/wiki/Use-Case:-Compress-Image)        | May 2022  | PiXS                 |
+| [UC8 Pixel art](https://github.com/se-pixs/docs/wiki/Use-Case:-Convert-to-pixel-art) | May 2022  | PiXS                 |
+| [UC9 Resize image](https://github.com/se-pixs/docs/wiki/Use-Case:-Resize-Image) | May 2022  | PiXS                 |
+| [UC10 Reverse](https://github.com/se-pixs/docs/wiki/Use-Case:-Reverse) | May 2022  | PiXS                 |
+| [Test Plan](https://github.com/se-pixs/docs/wiki/Test-Plan)             | Apr. 2021  | PiXS                 |
+| [SRS](https://github.com/se-pixs/docs/wiki/Software-Requirements-Specification)| Oct. 2021  | PiXS                 |
+| [SAD](https://github.com/se-pixs/docs/wiki/Software-Architecture-Document)| Oct. 2021  | PiXS                 |
 
 
 ## 2. Evaluation Mission and Test Motivation
