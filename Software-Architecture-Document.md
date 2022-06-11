@@ -131,7 +131,6 @@ Here you can find the class diagrams for the backend and frontend:
 ![frontend](https://github.com/se-pixs/docs/blob/main/class-diagrams/class-diagram-frontend.drawio.svg)
 
 #### 5.2.1 Command Design Pattern
-tbd.
 For refactoring purposes, the Command Design pattern has been implemented in the backend of the codebase. The Command design pattern is all about modularization. The intent of this design pattern is to encapsulate requests and, thereby, parametrize the behavior between frontend and backend. To be precise: it’ll be separating the method invoker (client) from the executor (server). In the end, this is achieved by using abstract classes and a kind of polymorphism. This way, the actions in the backend can be modularized. 
 
 On the surface, this change can be witnessed by looking at the request: 
