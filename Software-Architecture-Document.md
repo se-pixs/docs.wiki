@@ -140,7 +140,7 @@ On the surface, this change can be witnessed by looking at the request:
 In the end, those patterns help to get a more clear overview of the codebase and to be able to extend it in an easier way. 
 The following picture depicts the architectural view of this design pattern. 
 
-![backend](https://github.com/se-pixs/docs/blob/main/class-diagrams/class-diagram-Backend.drawio.svg)
+![backend](https://github.com/se-pixs/docs/blob/main/architecture/sad-Design-pattern.drawio.svg)
 
 ## 6. Process View
 
