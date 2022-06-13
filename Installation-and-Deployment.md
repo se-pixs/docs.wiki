@@ -23,6 +23,8 @@ nano docker-compose.yml
 Set BACKEND_RESOURCES_URL to http://<IP Address of your Host>:8000
 Then add your IP Address to ALLOWED_HOSTS.
 
+cd ../frontend mv pixs.config.template.js pixs.config.js
+
 ## Image build and execution
 ```shell
 cd frontend
