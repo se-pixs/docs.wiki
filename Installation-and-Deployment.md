@@ -1,3 +1,46 @@
+# Clientside Installation
+Our webapp is entirely containerized.
+Therefore some prerequisites have to be satisfied.
+
+## Prerequisites
+### 1. Docker
+If not already present you may want to consult the public installation guide [here.](https://docs.docker.com/get-docker/).
+### 2. docker-compose
+If not already present see [here](https://docs.docker.com/compose/install/) for installation instructions.
+
+## Clone repositories
+Clone both of our repos.
+You can go with:
+```shell
+git clone https://github.com/se-pixs/frontend.git
+git clone https://github.com/se-pixs/backend.git
+````
+## Customize configuration
+```shell
+cd backend
+nano docker-compose.yml
+````
+Set BACKEND_RESOURCES_URL to http://<IP Address of your Host>:8000
+Then add your IP Address to ALLOWED_HOSTS.
+
+## Image build and execution
+```shell
+cd frontend
+docker build . -t frontend:latest
+
+cd ../backend
+docker build . -t backend:latest
+```
+With the same pwd still, execute:
+```shell
+docker-compose up -d
+````
+to start the containers.
+
+Go to http://localhost:3000 to access the webapp.
+
+
+
 # GitHub Runner setup for organization Pixs
 ## Download & Preparation
 ### Create seperate user
