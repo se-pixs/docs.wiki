@@ -1,4 +1,4 @@
-# Clientside Installation
+# Installation
 Our webapp is entirely containerized.
 Therefore some prerequisites have to be satisfied.
 
