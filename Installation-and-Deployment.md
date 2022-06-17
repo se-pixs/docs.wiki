@@ -24,16 +24,16 @@ git clone https://github.com/se-pixs/backend.git
    cd backend
    nano docker-compose.yml
    ````
-Add the LAN IP Address of your docker host to the allowed ALLOWED_HOSTS env variable.
+   Add the LAN IP Address of your docker host to the allowed ALLOWED_HOSTS env variable.
 
-Open
-```shell
-nano configurations/server-config.json
-````
-Change the value of ALLOWED_ORIGIN in line 19 and 37 to
-```shell
-http://<LAN IP Address of your Dockerhost>:3000
-```
+2. Open
+   ```shell
+   nano configurations/server-config.json
+   ````
+   Change the value of ALLOWED_ORIGIN in line 19 and 37 to
+   ```shell
+   http://<LAN IP Address of your Dockerhost>:3000
+   ```
 
 ### Frontend
  -Navigate to the frontend folder
