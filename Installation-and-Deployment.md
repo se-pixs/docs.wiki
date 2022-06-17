@@ -18,11 +18,12 @@ git clone https://github.com/se-pixs/backend.git
 ## Customize configuration
 
 ### Backend
-Navigate to the backend folder:
-```shell
-cd backend
-nano docker-compose.yml
-````
+1. Navigate to the backend folder:
+   test
+   ```shell
+   cd backend
+   nano docker-compose.yml
+   ````
 Add the LAN IP Address of your docker host to the allowed ALLOWED_HOSTS env variable.
 
 Open
