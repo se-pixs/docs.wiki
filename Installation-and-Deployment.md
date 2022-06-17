@@ -19,58 +19,59 @@ git clone https://github.com/se-pixs/backend.git
 
 ### Backend
 1. Navigate to the backend folder:
-   test
    ```shell
    cd backend
+   ```
+2. Edit:
+   ```shell
    nano docker-compose.yml
    ````
-   Add the LAN IP Address of your docker host to the allowed ALLOWED_HOSTS env variable.
+   Add the LAN IP Address of your docker host to the allowed ALLOWED_HOSTS env variable. Values are separated by a ",".
 
-2. Open
+2. Open:
    ```shell
    nano configurations/server-config.json
    ````
-   Change the value of ALLOWED_ORIGIN in line 19 and 37 to
+   Change the value of ALLOWED_ORIGIN in line 19 and 37 to:
    ```shell
    http://<LAN IP Address of your Dockerhost>:3000
    ```
 
 ### Frontend
- -Navigate to the frontend folder
+1. Navigate to the frontend folder
    ```shell
    cd ../frontend
    ```
+2. Run:
+   ```shell
+   rm .env.local
+   echo "NEXT_PUBLIC_BACKEND_EXTERNAL_ADDRESS=http://<LAN IP Address of your Dockerhost>:8000" > .env.local
+   ````
 
-Open .env.local
-```shell
-nano .env.local
-```
-Delete all lines and paste:
-```shell
-NEXT_PUBLIC_BACKEND_EXTERNAL_ADDRESS=http://<LAN IP Address of your Dockerhost>:8000
-````
-
-Quit nano and execute:
-```shell
-mv pixs.config.template.js pixs.config.js
-```
+3. Quit nano and execute:
+   ```shell
+   mv pixs.config.template.js pixs.config.js
+   ```
 
 ## Image build and execution
-```shell
-cd frontend
-docker build . -t frontend:latest
+1. In the frontend folder run:
+   ```shell
+   docker build . -t frontend:latest
 
-cd ../backend
-docker build . -t backend:latest
+2. Then run:
+   ```shell
+   cd ../backend
+   docker build . -t backend:latest
+   ```
+
+3. With the same pwd still, execute:
+   ```shell
+   docker-compose up -d
+   ```
+You might wait approximately 30 seconds before accessing PiXS at
+```shell
+http://<LAN IP Address of your Dockerhost>:3000
 ```
-With the same pwd still, execute:
-```shell
-docker-compose up -d
-````
-to start the containers.
-
-Go to http://localhost:3000 to access the webapp.
-
 
 
 # GitHub Runner setup for organization Pixs
