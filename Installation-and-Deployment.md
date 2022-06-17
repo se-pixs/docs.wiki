@@ -35,10 +35,10 @@ http://<LAN IP Address of your Dockerhost>:3000
 ```
 
 ### Frontend
-Navigate to the frontend folder
-```shell
-cd ../frontend
-```
+- Navigate to the frontend folder
+  ```shell
+  cd ../frontend
+  ```
 
 Open .env.local
 ```shell
