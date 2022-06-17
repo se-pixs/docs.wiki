@@ -20,10 +20,22 @@ git clone https://github.com/se-pixs/backend.git
 cd backend
 nano docker-compose.yml
 ````
-Set BACKEND_RESOURCES_URL to http://<IP Address of your Host>:8000
-Then add your IP Address to ALLOWED_HOSTS.
+Then add the LAN IP Address of your docker host to the allowed ALLOWED_HOSTS env variable.
 
-cd ../frontend mv pixs.config.template.js pixs.config.js
+Open .env.local
+```shell
+nano .env.local
+```
+Delete all lines and paste
+```shell
+NEXT_PUBLIC_BACKEND_EXTERNAL_ADDRESS=http://<LAN IP Address of your Dockerhost>:8000
+````
+
+Navigate into the frontend folder.
+Execute:
+```shell
+mv pixs.config.template.js pixs.config.js
+```
 
 ## Image build and execution
 ```shell
