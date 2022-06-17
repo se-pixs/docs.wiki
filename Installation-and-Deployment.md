@@ -17,6 +17,8 @@ git clone https://github.com/se-pixs/backend.git
 ````
 ## Customize configuration
 
+### Backend
+Navigate to the backend folder:
 ```shell
 cd backend
 nano docker-compose.yml
@@ -31,6 +33,8 @@ Change the value of ALLOWED_ORIGIN in line 19 and 37 to
 ```shell
 http://<LAN IP Address of your Dockerhost>:3000
 ```
+
+### Frontend
 Navigate to the frontend folder
 ```shell
 cd ../frontend
@@ -40,13 +44,12 @@ Open .env.local
 ```shell
 nano .env.local
 ```
-Delete all lines and paste
+Delete all lines and paste:
 ```shell
 NEXT_PUBLIC_BACKEND_EXTERNAL_ADDRESS=http://<LAN IP Address of your Dockerhost>:8000
 ````
 
-Navigate into the frontend folder.
-Execute:
+Quit nano and execute:
 ```shell
 mv pixs.config.template.js pixs.config.js
 ```
