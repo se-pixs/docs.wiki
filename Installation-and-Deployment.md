@@ -1,7 +1,9 @@
 # Installation
 Our webapp is entirely containerized.
 Therefore some prerequisites have to be satisfied.
+
 Note: this application currently does not support Apple Silicon Chips or Windows. It is meant to be installed on Linux servers
+
 ## Prerequisites
 ### 1. Docker
 If not already present you may want to consult the public installation guide [here.](https://docs.docker.com/get-docker/).
