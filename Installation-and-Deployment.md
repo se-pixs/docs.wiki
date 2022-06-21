@@ -1,7 +1,7 @@
 # Installation
 Our webapp is entirely containerized.
 Therefore some prerequisites have to be satisfied.
-
+Note: this application currently does not support Apple Silicon Chips or Windows. It is meant to be installed on Linux servers
 ## Prerequisites
 ### 1. Docker
 If not already present you may want to consult the public installation guide [here.](https://docs.docker.com/get-docker/).
@@ -64,7 +64,7 @@ git clone https://github.com/se-pixs/backend.git
    docker build . -t backend:latest
    ```
 
-3. With the same pwd still, execute:
+3. With the same directory still, execute:
    ```shell
    docker-compose up -d
    ```
